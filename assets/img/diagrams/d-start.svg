@@ -1,0 +1,78 @@
+<svg class="schematic" viewBox="0 0 1240 700" role="img" aria-label="Система пуска" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dots-d-start" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#dbe3ee"/>
+    </pattern>
+  </defs>
+  <rect width="1240" height="700" fill="#ffffff"/>
+  <rect width="1240" height="700" fill="url(#dots-d-start)"/>
+  <rect x="16" y="16" width="1208" height="668" fill="none" stroke="#c3cedc" stroke-width="1.4"/>
+  <path d="M16 40V16h24M1224 40V16h-24M16 660v24h24M1224 660v24h-24" fill="none" stroke="#a97c16" stroke-width="1.5"/>
+  <text x="34" y="40" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9" letter-spacing="2" fill="#8a97a8">NIVA 2123 · СХЕМА ЭЛ-02</text>
+  
+    <rect x="40" y="120" width="390" height="150" rx="8" fill="none" stroke="#b9c5d4" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <text x="52" y="140" font-family="Consolas, 'Cascadia Mono', monospace" font-size="10" letter-spacing="1.4" fill="#7b8a9d">УПРАВЛЕНИЕ ПУСКОМ</text>
+    <rect x="40" y="300" width="370" height="180" rx="8" fill="none" stroke="#b9c5d4" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <text x="52" y="320" font-family="Consolas, 'Cascadia Mono', monospace" font-size="10" letter-spacing="1.4" fill="#7b8a9d">ПИТАНИЕ</text>
+    <rect x="430" y="240" width="340" height="190" rx="8" fill="none" stroke="#b9c5d4" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <text x="442" y="260" font-family="Consolas, 'Cascadia Mono', monospace" font-size="10" letter-spacing="1.4" fill="#7b8a9d">СТАРТЕР</text>
+  <g><path d="M132 379 L157 379 L157 349 L181 349" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M181 349 L270 349" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M324 349 L425 349" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M425 349 L425 315 L500 315" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M425 349 L425 193 L384 193 L384 183" fill="none" stroke="#c0392b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M181 349 L181 193 L100 193" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M152 193 L240 193" fill="none" stroke="#c0392b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M294 193 L307 193 L307 183 L320 183" fill="none" stroke="#2f855a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M320 205 L320 215 L320 292 L337 292" fill="none" stroke="#1d2a3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M384 205 L620 205 L620 215 L620 315 L578 315" fill="none" stroke="#b7791f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M500 331 L455 331 L455 470 L637 470 L637 470" fill="none" stroke="#1d2a3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M70 379 L45 379 L45 470 L45 470" fill="none" stroke="#1d2a3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g><text x="70" y="354" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">G1</text>
+      <rect x="70" y="360" width="62" height="38" rx="3" fill="#fff" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="84" y1="360" x2="84" y2="398" stroke="#1d2a3a" stroke-width="1.2"/>
+      <line x1="114" y1="360" x2="114" y2="398" stroke="#1d2a3a" stroke-width="1.2"/>
+      <text x="80" y="384" font-family="Consolas, 'Cascadia Mono', monospace" font-size="15" font-weight="700" fill="#1d2a3a">+</text>
+      <text x="118" y="384" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" font-weight="700" fill="#1d2a3a">−</text><text x="101" y="412" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">АКБ 12 В · 55 А·ч</text><text x="101" y="423" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8.5" fill="#8a97a8" text-anchor="middle">G1</text></g><g><circle cx="181" cy="349" r="4" fill="#1d2a3a"/></g><g><circle cx="425" cy="349" r="4" fill="#1d2a3a"/></g><g><text x="100" y="174" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">SA1</text>
+      <line x1="100" y1="193" x2="112" y2="193" stroke="#1d2a3a" stroke-width="1.6"/>
+      <circle cx="113" cy="193" r="2.4" fill="#fff" stroke="#1d2a3a" stroke-width="1.5"/>
+      <line x1="115" y1="191" x2="139" y2="184" stroke="#1d2a3a" stroke-width="1.6"/>
+      <circle cx="140" cy="193" r="2.4" fill="#fff" stroke="#1d2a3a" stroke-width="1.5"/>
+      <line x1="142" y1="193" x2="152" y2="193" stroke="#1d2a3a" stroke-width="1.6"/><text x="126" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Замок зажигания</text></g><g><text x="240" y="178" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F1</text>
+      <line x1="240" y1="193" x2="294" y2="193" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="251" y="184" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="251" y1="193" x2="283" y2="193" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="267" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F1 · 5 А</text></g><g><text x="320" y="164" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">K1</text>
+      <rect x="320" y="170" width="64" height="48" fill="#fff" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="324" y1="183" x2="342" y2="183" stroke="#1d2a3a" stroke-width="1.4"/>
+      <path d="M342 179 q6 4 0 8" fill="none" stroke="#1d2a3a" stroke-width="1.4"/>
+      <path d="M338 199 q6 4 0 8" fill="none" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="324" y1="205" x2="342" y2="205" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="362" y1="183" x2="380" y2="183" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="362" y1="205" x2="380" y2="205" stroke="#1d2a3a" stroke-width="1.4"/>
+      <circle cx="354" cy="205" r="2.2" fill="#1d2a3a"/>
+      <line x1="354" y1="203" x2="366" y2="187" stroke="#1d2a3a" stroke-width="1.5"/><text x="352" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Реле стартера</text></g><g><text x="320" y="286" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">GND3</text>
+      <line x1="337" y1="292" x2="337" y2="303" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="324" y1="303" x2="350" y2="303" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="329" y1="308" x2="345" y2="308" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="334" y1="313" x2="340" y2="313" stroke="#1d2a3a" stroke-width="1.6"/><text x="337" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Масса реле</text></g><g><text x="270" y="334" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F0</text>
+      <line x1="270" y1="349" x2="324" y2="349" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="281" y="340" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="281" y1="349" x2="313" y2="349" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="297" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F0 · 30 А</text></g><g><text x="500" y="294" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">M1</text>
+      <rect x="500" y="300" width="78" height="46" rx="3" fill="#fff" stroke="#1d2a3a" stroke-width="1.7"/>
+      <text x="539" y="320" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9" font-weight="700" fill="#1d2a3a" text-anchor="middle">СТАРТЕР</text>
+      <text x="539" y="333" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" fill="#4b5b70" text-anchor="middle">тяговое реле</text><text x="539" y="360" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Стартер</text></g><g><text x="28" y="464" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">GND1</text>
+      <line x1="45" y1="470" x2="45" y2="481" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="32" y1="481" x2="58" y2="481" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="37" y1="486" x2="53" y2="486" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="42" y1="491" x2="48" y2="491" stroke="#1d2a3a" stroke-width="1.6"/><text x="45" y="508" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Масса кузова</text></g><g><text x="620" y="464" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">GND2</text>
+      <line x1="637" y1="470" x2="637" y2="481" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="624" y1="481" x2="650" y2="481" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="629" y1="486" x2="645" y2="486" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="634" y1="491" x2="640" y2="491" stroke="#1d2a3a" stroke-width="1.6"/><text x="637" y="508" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Масса двигателя</text></g>
+  
+    <text x="40" y="540" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#6b7a8d">При повороте ключа в положение «стартер» питание через замок SA1 и предохранитель F1 подаётся на обмотку реле K1.</text>
+    <text x="40" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#6b7a8d">Контакты реле замыкают цепь управления тяговым реле стартера. Силовая цепь стартера защищена предохранителем F0 30 А.</text>
+    <text x="40" y="580" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#6b7a8d">Проверка: при прокрутке напряжение на АКБ не должно падать ниже 9,5 В. Падение напряжения более 1 В на силовых проводах указывает на плохой контакт.</text>
+    <text x="40" y="608" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#b8382c">ВНИМАНИЕ: не удерживайте стартер дольше 10 секунд; между попытками делайте паузу не менее 30 секунд.</text>
+  
+    <g>
+      <rect x="904" y="608" width="312" height="68" fill="#fff" stroke="#1d2a3a" stroke-width="1.3"/>
+      <line x1="904" y1="630" x2="1216" y2="630" stroke="#1d2a3a" stroke-width="1"/>
+      <line x1="904" y1="654" x2="1216" y2="654" stroke="#1d2a3a" stroke-width="1"/>
+      <line x1="1090" y1="654" x2="1090" y2="676" stroke="#1d2a3a" stroke-width="1"/>
+      <text x="914" y="623" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8" letter-spacing="1.6" fill="#7b8a9d">СХЕМА ЭЛЕКТРООБОРУДОВАНИЯ · ЛИСТ 1/1</text>
+      <text x="914" y="644" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1d2a3a">Система пуска</text>
+      <text x="914" y="667" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8.5" fill="#4b5b70">NIVA 2123 · 2017 · 12 В</text>
+      <text x="1100" y="667" font-family="Consolas, 'Cascadia Mono', monospace" font-size="7.5" fill="#7b8a9d">МАСШТАБ Б/М</text>
+      <text x="1208" y="644" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8" fill="#7b8a9d" text-anchor="end">NIVA.WIKI</text>
+    </g>
+</svg>

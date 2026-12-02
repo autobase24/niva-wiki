@@ -1,0 +1,88 @@
+<svg class="schematic" viewBox="0 0 1240 660" role="img" aria-label="Отопитель и вентилятор" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dots-d-heater" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#dbe3ee"/>
+    </pattern>
+  </defs>
+  <rect width="1240" height="660" fill="#ffffff"/>
+  <rect width="1240" height="660" fill="url(#dots-d-heater)"/>
+  <rect x="16" y="16" width="1208" height="628" fill="none" stroke="#c3cedc" stroke-width="1.4"/>
+  <path d="M16 40V16h24M1224 40V16h-24M16 620v24h24M1224 620v24h-24" fill="none" stroke="#a97c16" stroke-width="1.5"/>
+  <text x="34" y="40" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9" letter-spacing="2" fill="#8a97a8">NIVA 2123 · СХЕМА ЭЛ-08</text>
+  
+    <rect x="40" y="60" width="330" height="420" rx="8" fill="none" stroke="#b9c5d4" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <text x="52" y="80" font-family="Consolas, 'Cascadia Mono', monospace" font-size="10" letter-spacing="1.4" fill="#7b8a9d">ПИТАНИЕ И УПРАВЛЕНИЕ</text>
+    <rect x="380" y="60" width="395" height="420" rx="8" fill="none" stroke="#b9c5d4" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <text x="392" y="80" font-family="Consolas, 'Cascadia Mono', monospace" font-size="10" letter-spacing="1.4" fill="#7b8a9d">РЕЛЕ И ПРЕДОХРАНИТЕЛИ</text>
+    <rect x="795" y="60" width="405" height="420" rx="8" fill="none" stroke="#b9c5d4" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <text x="807" y="80" font-family="Consolas, 'Cascadia Mono', monospace" font-size="10" letter-spacing="1.4" fill="#7b8a9d">ОТОПИТЕЛЬ И ВЕНТИЛЯТОР</text>
+  <g><path d="M182 359 L200 359 L200 180 L250 180" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M120 359 L95 359 L95 420" fill="none" stroke="#1d2a3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M302 180 L370 180 L440 180" fill="none" stroke="#2b6cb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="376" y="175" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8.5" fill="#2b6cb0" paint-order="stroke" stroke="#fff" stroke-width="3">15</text></g><g><path d="M440 202 L397 202 L397 260" fill="none" stroke="#1d2a3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M504 180 L560 180" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M614 180 L690 180" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M742 180 L820 180" fill="none" stroke="#2b6cb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M868 180 L900 180 L900 400 L930 400" fill="none" stroke="#b7791f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M976 400 L1020 400" fill="none" stroke="#b7791f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M1062 400 L1120 400 L1120 440" fill="none" stroke="#1d2a3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g><text x="120" y="334" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">G1</text>
+      <rect x="120" y="340" width="62" height="38" rx="3" fill="#fff" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="134" y1="340" x2="134" y2="378" stroke="#1d2a3a" stroke-width="1.2"/>
+      <line x1="164" y1="340" x2="164" y2="378" stroke="#1d2a3a" stroke-width="1.2"/>
+      <text x="130" y="364" font-family="Consolas, 'Cascadia Mono', monospace" font-size="15" font-weight="700" fill="#1d2a3a">+</text>
+      <text x="168" y="364" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" font-weight="700" fill="#1d2a3a">−</text><text x="151" y="392" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">АКБ 12 В · 55 А·ч</text><text x="151" y="403" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8.5" fill="#8a97a8" text-anchor="middle">12 В</text></g><g><text x="78" y="414" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">GND1</text>
+      <line x1="95" y1="420" x2="95" y2="431" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="82" y1="431" x2="108" y2="431" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="87" y1="436" x2="103" y2="436" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="92" y1="441" x2="98" y2="441" stroke="#1d2a3a" stroke-width="1.6"/><text x="95" y="458" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Масса кузова</text></g><g><text x="250" y="161" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">SA1</text>
+      <line x1="250" y1="180" x2="262" y2="180" stroke="#1d2a3a" stroke-width="1.6"/>
+      <circle cx="263" cy="180" r="2.4" fill="#fff" stroke="#1d2a3a" stroke-width="1.5"/>
+      <line x1="265" y1="178" x2="289" y2="171" stroke="#1d2a3a" stroke-width="1.6"/>
+      <circle cx="290" cy="180" r="2.4" fill="#fff" stroke="#1d2a3a" stroke-width="1.5"/>
+      <line x1="292" y1="180" x2="302" y2="180" stroke="#1d2a3a" stroke-width="1.6"/><text x="276" y="207" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Выключатель отопителя</text></g><g><text x="440" y="161" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">K1</text>
+      <rect x="440" y="167" width="64" height="48" fill="#fff" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="444" y1="180" x2="462" y2="180" stroke="#1d2a3a" stroke-width="1.4"/>
+      <path d="M462 176 q6 4 0 8" fill="none" stroke="#1d2a3a" stroke-width="1.4"/>
+      <path d="M458 196 q6 4 0 8" fill="none" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="444" y1="202" x2="462" y2="202" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="482" y1="180" x2="500" y2="180" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="482" y1="202" x2="500" y2="202" stroke="#1d2a3a" stroke-width="1.4"/>
+      <circle cx="474" cy="202" r="2.2" fill="#1d2a3a"/>
+      <line x1="474" y1="200" x2="486" y2="184" stroke="#1d2a3a" stroke-width="1.5"/><text x="472" y="229" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Реле вентилятора</text></g><g><text x="380" y="254" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">GND2</text>
+      <line x1="397" y1="260" x2="397" y2="271" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="384" y1="271" x2="410" y2="271" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="389" y1="276" x2="405" y2="276" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="394" y1="281" x2="400" y2="281" stroke="#1d2a3a" stroke-width="1.6"/><text x="397" y="298" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Масса реле</text></g><g><text x="560" y="165" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F12</text>
+      <line x1="560" y1="180" x2="614" y2="180" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="571" y="171" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="571" y1="180" x2="603" y2="180" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="587" y="203" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F12 · 25 А</text></g><g><text x="690" y="161" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">SA2</text>
+      <line x1="690" y1="180" x2="702" y2="180" stroke="#1d2a3a" stroke-width="1.6"/>
+      <circle cx="703" cy="180" r="2.4" fill="#fff" stroke="#1d2a3a" stroke-width="1.5"/>
+      <line x1="705" y1="178" x2="729" y2="171" stroke="#1d2a3a" stroke-width="1.6"/>
+      <circle cx="730" cy="180" r="2.4" fill="#fff" stroke="#1d2a3a" stroke-width="1.5"/>
+      <line x1="732" y1="180" x2="742" y2="180" stroke="#1d2a3a" stroke-width="1.6"/><text x="716" y="207" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Переключатель скоростей</text></g><g><text x="820" y="161" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">X1</text>
+      <path d="M820 171 H862 L868 180 L862 189 H820 Z" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="826" y1="175" x2="826" y2="185" stroke="#1d2a3a" stroke-width="1"/>
+      <line x1="832" y1="175" x2="832" y2="185" stroke="#1d2a3a" stroke-width="1"/><text x="844" y="207" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Разъём X1</text></g><g><text x="930" y="386" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">R1</text>
+      <line x1="930" y1="400" x2="938" y2="400" stroke="#1d2a3a" stroke-width="1.5"/>
+      <path d="M938 400 l4 -7 6 14 6 -14 6 14 4 -7" fill="none" stroke="#1d2a3a" stroke-width="1.5"/>
+      <line x1="968" y1="400" x2="976" y2="400" stroke="#1d2a3a" stroke-width="1.5"/><text x="953" y="422" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Резистор скоростей</text></g><g><text x="1020" y="373" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">M1</text>
+      <circle cx="1041" cy="400" r="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.7"/>
+      <text x="1041" y="406" font-family="Consolas, 'Cascadia Mono', monospace" font-size="15" font-weight="700" fill="#1d2a3a" text-anchor="middle">M</text>
+      <line x1="1020" y1="400" x2="1023" y2="400" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="1059" y1="400" x2="1062" y2="400" stroke="#1d2a3a" stroke-width="1.6"/><text x="1041" y="435" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Мотор вентилятора</text></g><g><text x="1103" y="434" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">GND3</text>
+      <line x1="1120" y1="440" x2="1120" y2="451" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="1107" y1="451" x2="1133" y2="451" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="1112" y1="456" x2="1128" y2="456" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="1117" y1="461" x2="1123" y2="461" stroke="#1d2a3a" stroke-width="1.6"/><text x="1120" y="478" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Масса вентилятора</text></g>
+  
+    <text x="40" y="500" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#6b7a8d">Цепь вентилятора отопителя: выключатель SA1 — реле K1 — предохранитель F12 — переключатель скоростей SA2 — разъём X1.</text>
+    <text x="40" y="522" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#6b7a8d">Резистор скоростей R1 включён последовательно с мотором M1 и ограничивает частоту вращения на пониженных передачах.</text>
+    <text x="40" y="544" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#6b7a8d">На максимальной скорости секции резистора шунтируются контактами переключателя — двигатель получает полное напряжение.</text>
+    <text x="40" y="566" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#6b7a8d">Разъём X1 расположен у корпуса отопителя; при пропадании контакта вентилятор работает неустойчиво или не включается.</text>
+    <text x="40" y="588" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#b8382c">ВНИМАНИЕ: перед заменой резистора скоростей и мотора отключайте аккумуляторную батарею — возможен нагрев и оплавление разъёма X1.</text>
+  
+    <g>
+      <rect x="904" y="568" width="312" height="68" fill="#fff" stroke="#1d2a3a" stroke-width="1.3"/>
+      <line x1="904" y1="590" x2="1216" y2="590" stroke="#1d2a3a" stroke-width="1"/>
+      <line x1="904" y1="614" x2="1216" y2="614" stroke="#1d2a3a" stroke-width="1"/>
+      <line x1="1090" y1="614" x2="1090" y2="636" stroke="#1d2a3a" stroke-width="1"/>
+      <text x="914" y="583" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8" letter-spacing="1.6" fill="#7b8a9d">СХЕМА ЭЛЕКТРООБОРУДОВАНИЯ · ЛИСТ 1/1</text>
+      <text x="914" y="604" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1d2a3a">Отопитель и вентилятор</text>
+      <text x="914" y="627" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8.5" fill="#4b5b70">NIVA 2123 · 2017 · 12 В</text>
+      <text x="1100" y="627" font-family="Consolas, 'Cascadia Mono', monospace" font-size="7.5" fill="#7b8a9d">МАСШТАБ Б/М</text>
+      <text x="1208" y="604" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8" fill="#7b8a9d" text-anchor="end">NIVA.WIKI</text>
+    </g>
+</svg>

@@ -1,0 +1,132 @@
+<svg class="schematic" viewBox="0 0 1240 820" role="img" aria-label="Блоки предохранителей и реле" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dots-d-fuses" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#dbe3ee"/>
+    </pattern>
+  </defs>
+  <rect width="1240" height="820" fill="#ffffff"/>
+  <rect width="1240" height="820" fill="url(#dots-d-fuses)"/>
+  <rect x="16" y="16" width="1208" height="788" fill="none" stroke="#c3cedc" stroke-width="1.4"/>
+  <path d="M16 40V16h24M1224 40V16h-24M16 780v24h24M1224 780v24h-24" fill="none" stroke="#a97c16" stroke-width="1.5"/>
+  <text x="34" y="40" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9" letter-spacing="2" fill="#8a97a8">NIVA 2123 · СХЕМА ЭЛ-10</text>
+  
+    <rect x="60" y="100" width="520" height="520" rx="8" fill="none" stroke="#b9c5d4" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <text x="72" y="120" font-family="Consolas, 'Cascadia Mono', monospace" font-size="10" letter-spacing="1.4" fill="#7b8a9d">МОНТАЖНЫЙ БЛОК В САЛОНЕ</text>
+    <rect x="660" y="100" width="520" height="300" rx="8" fill="none" stroke="#b9c5d4" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <text x="672" y="120" font-family="Consolas, 'Cascadia Mono', monospace" font-size="10" letter-spacing="1.4" fill="#7b8a9d">БЛОК В МОТОРНОМ ОТСЕКЕ</text>
+  
+  <g><text x="90" y="164" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F1</text>
+      <line x1="90" y1="179" x2="144" y2="179" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="101" y="170" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="101" y1="179" x2="133" y2="179" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="117" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F1 · 15 А</text></g><g><text x="210" y="164" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F2</text>
+      <line x1="210" y1="179" x2="264" y2="179" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="221" y="170" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="221" y1="179" x2="253" y2="179" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="237" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F2 · 7,5 А</text></g><g><text x="330" y="164" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F3</text>
+      <line x1="330" y1="179" x2="384" y2="179" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="341" y="170" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="341" y1="179" x2="373" y2="179" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="357" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F3 · 10 А</text></g><g><text x="450" y="164" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F4</text>
+      <line x1="450" y1="179" x2="504" y2="179" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="461" y="170" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="461" y1="179" x2="493" y2="179" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="477" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F4 · 15 А</text></g><g><text x="90" y="264" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F5</text>
+      <line x1="90" y1="279" x2="144" y2="279" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="101" y="270" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="101" y1="279" x2="133" y2="279" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="117" y="302" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F5 · 7,5 А</text></g><g><text x="210" y="264" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F6</text>
+      <line x1="210" y1="279" x2="264" y2="279" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="221" y="270" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="221" y1="279" x2="253" y2="279" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="237" y="302" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F6 · 30 А</text></g><g><text x="330" y="264" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F7</text>
+      <line x1="330" y1="279" x2="384" y2="279" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="341" y="270" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="341" y1="279" x2="373" y2="279" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="357" y="302" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F7 · 15 А</text></g><g><text x="450" y="264" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F8</text>
+      <line x1="450" y1="279" x2="504" y2="279" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="461" y="270" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="461" y1="279" x2="493" y2="279" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="477" y="302" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F8 · 10 А</text></g><g><text x="90" y="364" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F9</text>
+      <line x1="90" y1="379" x2="144" y2="379" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="101" y="370" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="101" y1="379" x2="133" y2="379" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="117" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F9 · 20 А</text></g><g><text x="210" y="364" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F10</text>
+      <line x1="210" y1="379" x2="264" y2="379" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="221" y="370" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="221" y1="379" x2="253" y2="379" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="237" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F10 · 15 А</text></g><g><text x="330" y="364" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F11</text>
+      <line x1="330" y1="379" x2="384" y2="379" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="341" y="370" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="341" y1="379" x2="373" y2="379" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="357" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F11 · 7,5 А</text></g><g><text x="450" y="364" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F12</text>
+      <line x1="450" y1="379" x2="504" y2="379" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="461" y="370" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="461" y1="379" x2="493" y2="379" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="477" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F12 · 10 А</text></g><g><text x="90" y="464" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F13</text>
+      <line x1="90" y1="479" x2="144" y2="479" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="101" y="470" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="101" y1="479" x2="133" y2="479" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="117" y="502" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F13 · 15 А</text></g><g><text x="210" y="464" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F14</text>
+      <line x1="210" y1="479" x2="264" y2="479" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="221" y="470" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="221" y1="479" x2="253" y2="479" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="237" y="502" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F14 · 20 А</text></g><g><text x="330" y="464" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F15</text>
+      <line x1="330" y1="479" x2="384" y2="479" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="341" y="470" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="341" y1="479" x2="373" y2="479" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="357" y="502" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F15 · 10 А</text></g><g><text x="450" y="464" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F16</text>
+      <line x1="450" y1="479" x2="504" y2="479" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="461" y="470" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="461" y1="479" x2="493" y2="479" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="477" y="502" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F16 · 30 А</text></g><g><text x="700" y="164" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F20</text>
+      <line x1="700" y1="179" x2="754" y2="179" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="711" y="170" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="711" y1="179" x2="743" y2="179" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="727" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F20 · 60 А</text></g><g><text x="810" y="164" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F21</text>
+      <line x1="810" y1="179" x2="864" y2="179" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="821" y="170" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="821" y1="179" x2="853" y2="179" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="837" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F21 · 30 А</text></g><g><text x="920" y="164" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F22</text>
+      <line x1="920" y1="179" x2="974" y2="179" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="931" y="170" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="931" y1="179" x2="963" y2="179" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="947" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F22 · 30 А</text></g><g><text x="1030" y="164" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F23</text>
+      <line x1="1030" y1="179" x2="1084" y2="179" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="1041" y="170" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="1041" y1="179" x2="1073" y2="179" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="1057" y="202" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F23 · 50 А</text></g><g><text x="700" y="254" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">K1</text>
+      <rect x="700" y="260" width="64" height="48" fill="#fff" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="704" y1="273" x2="722" y2="273" stroke="#1d2a3a" stroke-width="1.4"/>
+      <path d="M722 269 q6 4 0 8" fill="none" stroke="#1d2a3a" stroke-width="1.4"/>
+      <path d="M718 289 q6 4 0 8" fill="none" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="704" y1="295" x2="722" y2="295" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="742" y1="273" x2="760" y2="273" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="742" y1="295" x2="760" y2="295" stroke="#1d2a3a" stroke-width="1.4"/>
+      <circle cx="734" cy="295" r="2.2" fill="#1d2a3a"/>
+      <line x1="734" y1="293" x2="746" y2="277" stroke="#1d2a3a" stroke-width="1.5"/><text x="732" y="322" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">K1 · стартер</text></g><g><text x="830" y="254" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">K2</text>
+      <rect x="830" y="260" width="64" height="48" fill="#fff" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="834" y1="273" x2="852" y2="273" stroke="#1d2a3a" stroke-width="1.4"/>
+      <path d="M852 269 q6 4 0 8" fill="none" stroke="#1d2a3a" stroke-width="1.4"/>
+      <path d="M848 289 q6 4 0 8" fill="none" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="834" y1="295" x2="852" y2="295" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="872" y1="273" x2="890" y2="273" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="872" y1="295" x2="890" y2="295" stroke="#1d2a3a" stroke-width="1.4"/>
+      <circle cx="864" cy="295" r="2.2" fill="#1d2a3a"/>
+      <line x1="864" y1="293" x2="876" y2="277" stroke="#1d2a3a" stroke-width="1.5"/><text x="862" y="322" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">K2 · зажигание</text></g><g><text x="960" y="254" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">K3</text>
+      <rect x="960" y="260" width="64" height="48" fill="#fff" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="964" y1="273" x2="982" y2="273" stroke="#1d2a3a" stroke-width="1.4"/>
+      <path d="M982 269 q6 4 0 8" fill="none" stroke="#1d2a3a" stroke-width="1.4"/>
+      <path d="M978 289 q6 4 0 8" fill="none" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="964" y1="295" x2="982" y2="295" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="1002" y1="273" x2="1020" y2="273" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="1002" y1="295" x2="1020" y2="295" stroke="#1d2a3a" stroke-width="1.4"/>
+      <circle cx="994" cy="295" r="2.2" fill="#1d2a3a"/>
+      <line x1="994" y1="293" x2="1006" y2="277" stroke="#1d2a3a" stroke-width="1.5"/><text x="992" y="322" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">K3 · свет</text></g><g><text x="1090" y="254" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">K4</text>
+      <rect x="1090" y="260" width="64" height="48" fill="#fff" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="1094" y1="273" x2="1112" y2="273" stroke="#1d2a3a" stroke-width="1.4"/>
+      <path d="M1112 269 q6 4 0 8" fill="none" stroke="#1d2a3a" stroke-width="1.4"/>
+      <path d="M1108 289 q6 4 0 8" fill="none" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="1094" y1="295" x2="1112" y2="295" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="1132" y1="273" x2="1150" y2="273" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="1132" y1="295" x2="1150" y2="295" stroke="#1d2a3a" stroke-width="1.4"/>
+      <circle cx="1124" cy="295" r="2.2" fill="#1d2a3a"/>
+      <line x1="1124" y1="293" x2="1136" y2="277" stroke="#1d2a3a" stroke-width="1.5"/><text x="1122" y="322" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">K4 · вентилятор</text></g>
+  
+    <text x="60" y="660" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#6b7a8d">Нумерация и номиналы предохранителей приведены справочно и зависят от комплектации автомобиля. Перед заменой сверяйтесь с официальной схемой.</text>
+    <text x="60" y="680" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#6b7a8d">Перегоревший предохранитель заменяют только на аналогичный по номиналу. Если новый предохранитель сразу перегорает — ищите короткое замыкание в цепи.</text>
+    <text x="60" y="700" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#6b7a8d">Реле K1–K4 расположены в монтажном блоке; при проверке прослушивается щелчок и контролируется замыкание силовых контактов.</text>
+    <text x="60" y="732" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#b8382c">ВНИМАНИЕ: запрещается устанавливать предохранители увеличенного номинала и перемычки — это может привести к возгоранию проводки.</text>
+  
+    <g>
+      <rect x="904" y="728" width="312" height="68" fill="#fff" stroke="#1d2a3a" stroke-width="1.3"/>
+      <line x1="904" y1="750" x2="1216" y2="750" stroke="#1d2a3a" stroke-width="1"/>
+      <line x1="904" y1="774" x2="1216" y2="774" stroke="#1d2a3a" stroke-width="1"/>
+      <line x1="1090" y1="774" x2="1090" y2="796" stroke="#1d2a3a" stroke-width="1"/>
+      <text x="914" y="743" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8" letter-spacing="1.6" fill="#7b8a9d">СХЕМА ЭЛЕКТРООБОРУДОВАНИЯ · ЛИСТ 1/1</text>
+      <text x="914" y="764" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1d2a3a">Блоки предохранителей и реле</text>
+      <text x="914" y="787" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8.5" fill="#4b5b70">NIVA 2123 · 2017 · 12 В</text>
+      <text x="1100" y="787" font-family="Consolas, 'Cascadia Mono', monospace" font-size="7.5" fill="#7b8a9d">МАСШТАБ Б/М</text>
+      <text x="1208" y="764" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8" fill="#7b8a9d" text-anchor="end">NIVA.WIKI</text>
+    </g>
+</svg>

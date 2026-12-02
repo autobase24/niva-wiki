@@ -1,0 +1,99 @@
+<svg class="schematic" viewBox="0 0 1240 720" role="img" aria-label="Стеклоочиститель и омыватель" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dots-d-wiper" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#dbe3ee"/>
+    </pattern>
+  </defs>
+  <rect width="1240" height="720" fill="#ffffff"/>
+  <rect width="1240" height="720" fill="url(#dots-d-wiper)"/>
+  <rect x="16" y="16" width="1208" height="688" fill="none" stroke="#c3cedc" stroke-width="1.4"/>
+  <path d="M16 40V16h24M1224 40V16h-24M16 680v24h24M1224 680v24h-24" fill="none" stroke="#a97c16" stroke-width="1.5"/>
+  <text x="34" y="40" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9" letter-spacing="2" fill="#8a97a8">NIVA 2123 · СХЕМА ЭЛ-07</text>
+  
+    <rect x="40" y="60" width="310" height="440" rx="8" fill="none" stroke="#b9c5d4" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <text x="52" y="80" font-family="Consolas, 'Cascadia Mono', monospace" font-size="10" letter-spacing="1.4" fill="#7b8a9d">ПИТАНИЕ И УПРАВЛЕНИЕ</text>
+    <rect x="380" y="60" width="400" height="440" rx="8" fill="none" stroke="#b9c5d4" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <text x="392" y="80" font-family="Consolas, 'Cascadia Mono', monospace" font-size="10" letter-spacing="1.4" fill="#7b8a9d">РЕЛЕ И ПРЕДОХРАНИТЕЛИ</text>
+    <rect x="810" y="60" width="400" height="440" rx="8" fill="none" stroke="#b9c5d4" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <text x="822" y="80" font-family="Consolas, 'Cascadia Mono', monospace" font-size="10" letter-spacing="1.4" fill="#7b8a9d">СТЕКЛООЧИСТИТЕЛЬ И ОМЫВАТЕЛЬ</text>
+  <g><path d="M182 399 L200 399 L200 163 L280 163" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M120 399 L95 399 L95 460" fill="none" stroke="#1d2a3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M200 340 L280 340" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M332 163 L370 163 L450 163" fill="none" stroke="#2b6cb0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="376" y="158" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8.5" fill="#2b6cb0" paint-order="stroke" stroke="#fff" stroke-width="3">15</text></g><g><path d="M450 185 L407 185 L407 280" fill="none" stroke="#1d2a3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M514 163 L590 163" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M644 163 L648 163 L700 163" fill="none" stroke="#b7791f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="654" y="158" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8.5" fill="#b7791f" paint-order="stroke" stroke="#fff" stroke-width="3">очистка</text></g><g><path d="M748 163 L870 163" fill="none" stroke="#b7791f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M912 163 L980 163 L980 220" fill="none" stroke="#1d2a3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M332 340 L590 340" fill="none" stroke="#c0392b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M644 340 L650 340 L720 340" fill="none" stroke="#b7791f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="656" y="335" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8.5" fill="#b7791f" paint-order="stroke" stroke="#fff" stroke-width="3">омыватель</text></g><g><path d="M768 340 L870 340" fill="none" stroke="#b7791f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g><path d="M912 340 L980 340 L980 400" fill="none" stroke="#1d2a3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g><text x="120" y="374" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">G1</text>
+      <rect x="120" y="380" width="62" height="38" rx="3" fill="#fff" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="134" y1="380" x2="134" y2="418" stroke="#1d2a3a" stroke-width="1.2"/>
+      <line x1="164" y1="380" x2="164" y2="418" stroke="#1d2a3a" stroke-width="1.2"/>
+      <text x="130" y="404" font-family="Consolas, 'Cascadia Mono', monospace" font-size="15" font-weight="700" fill="#1d2a3a">+</text>
+      <text x="168" y="404" font-family="Consolas, 'Cascadia Mono', monospace" font-size="16" font-weight="700" fill="#1d2a3a">−</text><text x="151" y="432" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">АКБ 12 В · 55 А·ч</text><text x="151" y="443" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8.5" fill="#8a97a8" text-anchor="middle">12 В</text></g><g><text x="78" y="454" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">GND1</text>
+      <line x1="95" y1="460" x2="95" y2="471" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="82" y1="471" x2="108" y2="471" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="87" y1="476" x2="103" y2="476" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="92" y1="481" x2="98" y2="481" stroke="#1d2a3a" stroke-width="1.6"/><text x="95" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Масса кузова</text></g><g><circle cx="200" cy="340" r="4" fill="#1d2a3a"/></g><g><text x="280" y="144" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">SA1</text>
+      <line x1="280" y1="163" x2="292" y2="163" stroke="#1d2a3a" stroke-width="1.6"/>
+      <circle cx="293" cy="163" r="2.4" fill="#fff" stroke="#1d2a3a" stroke-width="1.5"/>
+      <line x1="295" y1="161" x2="319" y2="154" stroke="#1d2a3a" stroke-width="1.6"/>
+      <circle cx="320" cy="163" r="2.4" fill="#fff" stroke="#1d2a3a" stroke-width="1.5"/>
+      <line x1="322" y1="163" x2="332" y2="163" stroke="#1d2a3a" stroke-width="1.6"/><text x="306" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Переключатель стеклоочистителя</text></g><g><text x="280" y="321" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">SA2</text>
+      <line x1="280" y1="340" x2="292" y2="340" stroke="#1d2a3a" stroke-width="1.6"/>
+      <circle cx="293" cy="340" r="2.4" fill="#fff" stroke="#1d2a3a" stroke-width="1.5"/>
+      <line x1="295" y1="338" x2="319" y2="331" stroke="#1d2a3a" stroke-width="1.6"/>
+      <circle cx="320" cy="340" r="2.4" fill="#fff" stroke="#1d2a3a" stroke-width="1.5"/>
+      <line x1="322" y1="340" x2="332" y2="340" stroke="#1d2a3a" stroke-width="1.6"/><text x="306" y="367" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Кнопка омывателя</text></g><g><text x="450" y="144" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">K1</text>
+      <rect x="450" y="150" width="64" height="48" fill="#fff" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="454" y1="163" x2="472" y2="163" stroke="#1d2a3a" stroke-width="1.4"/>
+      <path d="M472 159 q6 4 0 8" fill="none" stroke="#1d2a3a" stroke-width="1.4"/>
+      <path d="M468 179 q6 4 0 8" fill="none" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="454" y1="185" x2="472" y2="185" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="492" y1="163" x2="510" y2="163" stroke="#1d2a3a" stroke-width="1.4"/>
+      <line x1="492" y1="185" x2="510" y2="185" stroke="#1d2a3a" stroke-width="1.4"/>
+      <circle cx="484" cy="185" r="2.2" fill="#1d2a3a"/>
+      <line x1="484" y1="183" x2="496" y2="167" stroke="#1d2a3a" stroke-width="1.5"/><text x="482" y="212" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Реле прерывистого режима</text></g><g><text x="390" y="274" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">GND2</text>
+      <line x1="407" y1="280" x2="407" y2="291" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="394" y1="291" x2="420" y2="291" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="399" y1="296" x2="415" y2="296" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="404" y1="301" x2="410" y2="301" stroke="#1d2a3a" stroke-width="1.6"/><text x="407" y="318" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Масса реле</text></g><g><text x="590" y="148" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F10</text>
+      <line x1="590" y1="163" x2="644" y2="163" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="601" y="154" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="601" y1="163" x2="633" y2="163" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="617" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F10 · 15 А</text></g><g><text x="700" y="144" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">X1</text>
+      <path d="M700 154 H742 L748 163 L742 172 H700 Z" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="706" y1="158" x2="706" y2="168" stroke="#1d2a3a" stroke-width="1"/>
+      <line x1="712" y1="158" x2="712" y2="168" stroke="#1d2a3a" stroke-width="1"/><text x="724" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Разъём X1</text></g><g><text x="870" y="136" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">M1</text>
+      <circle cx="891" cy="163" r="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.7"/>
+      <text x="891" y="169" font-family="Consolas, 'Cascadia Mono', monospace" font-size="15" font-weight="700" fill="#1d2a3a" text-anchor="middle">M</text>
+      <line x1="870" y1="163" x2="873" y2="163" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="909" y1="163" x2="912" y2="163" stroke="#1d2a3a" stroke-width="1.6"/><text x="891" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Мотор стеклоочистителя</text></g><g><text x="963" y="214" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">GND3</text>
+      <line x1="980" y1="220" x2="980" y2="231" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="967" y1="231" x2="993" y2="231" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="972" y1="236" x2="988" y2="236" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="977" y1="241" x2="983" y2="241" stroke="#1d2a3a" stroke-width="1.6"/><text x="980" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Масса мотора</text></g><g><text x="590" y="325" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">F11</text>
+      <line x1="590" y1="340" x2="644" y2="340" stroke="#1d2a3a" stroke-width="1.6"/>
+      <rect x="601" y="331" width="32" height="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="601" y1="340" x2="633" y2="340" stroke="#1d2a3a" stroke-width="1.2" stroke-dasharray="3 2"/><text x="617" y="363" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">F11 · 10 А</text></g><g><text x="720" y="321" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">X2</text>
+      <path d="M720 331 H762 L768 340 L762 349 H720 Z" fill="#fff" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="726" y1="335" x2="726" y2="345" stroke="#1d2a3a" stroke-width="1"/>
+      <line x1="732" y1="335" x2="732" y2="345" stroke="#1d2a3a" stroke-width="1"/><text x="744" y="367" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Разъём X2</text></g><g><text x="870" y="313" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">M2</text>
+      <circle cx="891" cy="340" r="18" fill="#fff" stroke="#1d2a3a" stroke-width="1.7"/>
+      <text x="891" y="346" font-family="Consolas, 'Cascadia Mono', monospace" font-size="15" font-weight="700" fill="#1d2a3a" text-anchor="middle">M</text>
+      <line x1="870" y1="340" x2="873" y2="340" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="909" y1="340" x2="912" y2="340" stroke="#1d2a3a" stroke-width="1.6"/><text x="891" y="375" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Мотор омывателя</text></g><g><text x="963" y="394" font-family="Consolas, 'Cascadia Mono', monospace" font-size="9.5" font-weight="700" fill="#a97c16">GND4</text>
+      <line x1="980" y1="400" x2="980" y2="411" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="967" y1="411" x2="993" y2="411" stroke="#1d2a3a" stroke-width="1.7"/>
+      <line x1="972" y1="416" x2="988" y2="416" stroke="#1d2a3a" stroke-width="1.6"/>
+      <line x1="977" y1="421" x2="983" y2="421" stroke="#1d2a3a" stroke-width="1.6"/><text x="980" y="438" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" fill="#4b5b70" text-anchor="middle">Масса омывателя</text></g>
+  
+    <text x="40" y="520" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#6b7a8d">Стеклоочиститель: переключатель SA1 — реле прерывистого режима K1 — предохранитель F10 — разъём X1 — мотор M1.</text>
+    <text x="40" y="542" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#6b7a8d">Омыватель: кнопка SA2 — предохранитель F11 — разъём X2 — мотор насоса M2; обе цепи питаются от АКБ через выключатель.</text>
+    <text x="40" y="564" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#6b7a8d">Реле K1 обеспечивает прерывистый режим и паузу; при отказе стеклоочиститель работает только на максимальной скорости.</text>
+    <text x="40" y="586" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#6b7a8d">Разъёмы X1 и X2 находятся в жгуте передка; при окислении контактов мотор может работать с перебоями.</text>
+    <text x="40" y="608" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#b8382c">ВНИМАНИЕ: не включайте стеклоочиститель на сухом стекле — возможны повреждение щёток и перегрев мотора.</text>
+  
+    <g>
+      <rect x="904" y="628" width="312" height="68" fill="#fff" stroke="#1d2a3a" stroke-width="1.3"/>
+      <line x1="904" y1="650" x2="1216" y2="650" stroke="#1d2a3a" stroke-width="1"/>
+      <line x1="904" y1="674" x2="1216" y2="674" stroke="#1d2a3a" stroke-width="1"/>
+      <line x1="1090" y1="674" x2="1090" y2="696" stroke="#1d2a3a" stroke-width="1"/>
+      <text x="914" y="643" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8" letter-spacing="1.6" fill="#7b8a9d">СХЕМА ЭЛЕКТРООБОРУДОВАНИЯ · ЛИСТ 1/1</text>
+      <text x="914" y="664" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#1d2a3a">Стеклоочиститель и омыватель</text>
+      <text x="914" y="687" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8.5" fill="#4b5b70">NIVA 2123 · 2017 · 12 В</text>
+      <text x="1100" y="687" font-family="Consolas, 'Cascadia Mono', monospace" font-size="7.5" fill="#7b8a9d">МАСШТАБ Б/М</text>
+      <text x="1208" y="664" font-family="Consolas, 'Cascadia Mono', monospace" font-size="8" fill="#7b8a9d" text-anchor="end">NIVA.WIKI</text>
+    </g>
+</svg>
