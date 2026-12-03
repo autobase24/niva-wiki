@@ -17,6 +17,10 @@
 
   var groups = [
     { type: 'vehicle', label: 'Автомобили и конфигурации', icon: 'car' },
+    { type: 'dtc', label: 'Коды неисправностей', icon: 'warning' },
+    { type: 'pinout', label: 'Распиновки', icon: 'plug' },
+    { type: 'sensor', label: 'Датчики и ЭБУ', icon: 'sensor' },
+    { type: 'legend', label: 'Легенды схем', icon: 'book' },
     { type: 'system', label: 'Системы', icon: 'grid' },
     { type: 'unit', label: 'Узлы', icon: 'layers' },
     { type: 'component', label: 'Компоненты и детали', icon: 'boltFastener' },

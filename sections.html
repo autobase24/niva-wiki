@@ -7,7 +7,7 @@
 <meta name="description" content="33 раздела технической энциклопедии Chevrolet Niva со статусом наполнения и ссылками на материалы.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0b1320">
-
+<meta name="niva-ai-endpoint" content="https://niva-wiki-ai.niva-wiki.workers.dev/api/ask">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/css/main.css">
 <link rel="stylesheet" href="assets/css/components.css">
@@ -55,10 +55,10 @@
       <a class="nav-link" href="index.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-home"></use></svg><span>Обзор</span></a><a class="nav-link" href="vehicles.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg><span>Автомобили</span></a><a class="nav-link" href="vehicle.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg><span>Общая информация</span></a><a class="nav-link is-active" href="sections.html" aria-current="page"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-grid"></use></svg><span>Разделы</span></a>
     </div><div class="nav__group">
       <span class="nav__label">Устройство</span>
-      <a class="nav-link" href="systems.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-grid"></use></svg><span>Системы</span></a><a class="nav-link" href="components.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-layers"></use></svg><span>Узлы и компоненты</span></a><a class="nav-link" href="faults.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-warning"></use></svg><span>Неисправности</span></a>
+      <a class="nav-link" href="systems.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-grid"></use></svg><span>Системы</span></a><a class="nav-link" href="components.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-layers"></use></svg><span>Узлы и компоненты</span></a><a class="nav-link" href="sensors.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-sensor"></use></svg><span>Датчики и ЭБУ</span></a><a class="nav-link" href="dtc.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-warning"></use></svg><span>Коды ошибок</span></a><a class="nav-link" href="faults.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-warning"></use></svg><span>Неисправности</span></a>
     </div><div class="nav__group">
       <span class="nav__label">Материалы</span>
-      <a class="nav-link" href="schemes.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-schematic"></use></svg><span>Схемы и чертежи</span></a><a class="nav-link" href="connectors.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-plug"></use></svg><span>Разъёмы</span></a><a class="nav-link" href="fuses.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-bolt"></use></svg><span>Предохранители и реле</span></a><a class="nav-link" href="procedures.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wrench"></use></svg><span>Работы и инструкции</span></a><a class="nav-link" href="torques.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-torque"></use></svg><span>Моменты затяжки</span></a><a class="nav-link" href="docs.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-book"></use></svg><span>Документация</span></a><a class="nav-link" href="sources.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-link"></use></svg><span>Источники</span></a><a class="nav-link" href="photos.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-photo"></use></svg><span>Фотографии</span></a>
+      <a class="nav-link" href="schemes.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-schematic"></use></svg><span>Схемы и чертежи</span></a><a class="nav-link" href="connectors.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-plug"></use></svg><span>Разъёмы</span></a><a class="nav-link" href="pinouts.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-list"></use></svg><span>Распиновки</span></a><a class="nav-link" href="scheme-legends.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-book"></use></svg><span>Легенды схем</span></a><a class="nav-link" href="fuses.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-bolt"></use></svg><span>Предохранители и реле</span></a><a class="nav-link" href="procedures.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wrench"></use></svg><span>Работы и инструкции</span></a><a class="nav-link" href="torques.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-torque"></use></svg><span>Моменты затяжки</span></a><a class="nav-link" href="docs.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-book"></use></svg><span>Документация</span></a><a class="nav-link" href="sources.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-link"></use></svg><span>Источники</span></a><a class="nav-link" href="photos.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-photo"></use></svg><span>Фотографии</span></a>
     </div>
     <div class="nav__group">
       <div class="nav__label-row">
@@ -157,7 +157,7 @@
     <div class="eyebrow">Структура энциклопедии</div>
     <h1>33 раздела технической энциклопедии</h1>
     <p class="page-head__lead">Единая карта разделов Chevrolet Niva: от общих сведений и двигателя до разъёмов, диагностики и каталогов. Статус честно показывает, какие материалы уже есть, а какие ещё требуют подтверждённых источников.</p>
-    <div class="meta-row"><span class="meta-row__item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-grid"></use></svg> 21 разделов доступны</span><span class="meta-row__item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg> 12 покрыты частично</span></div>
+    <div class="meta-row"><span class="meta-row__item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-grid"></use></svg> 25 разделов доступны</span><span class="meta-row__item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg> 8 покрыты частично</span></div>
   </div>
   
 </header>
@@ -271,6 +271,34 @@
       <span>11 учебных SVG и 165 оригинальных схем и чертежей.</span>
     </span>
     <span class="section-card__arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-chevronRight"></use></svg></span>
+  </a><a class="section-card section-card--available" href="sensors.html">
+    <span class="section-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>
+    <span class="section-card__body">
+      <strong>Электронные блоки управления</strong>
+      <span>4 ЭБУ ЭСУД (M7.9.7 Евро-2/3/4, АПС) с расположением и источниками; поздний ME17.9.71 — требует подтверждения.</span>
+    </span>
+    <span class="section-card__arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-chevronRight"></use></svg></span>
+  </a><a class="section-card section-card--available" href="sensors.html">
+    <span class="section-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>
+    <span class="section-card__body">
+      <strong>Датчики</strong>
+      <span>11 датчиков с назначением, расположением и сигналами; каталожные номера не подтверждены.</span>
+    </span>
+    <span class="section-card__arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-chevronRight"></use></svg></span>
+  </a><a class="section-card section-card--available" href="sensors.html">
+    <span class="section-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>
+    <span class="section-card__body">
+      <strong>Исполнительные механизмы</strong>
+      <span>14 исполнительных механизмов ЭСУД с описанием и источниками.</span>
+    </span>
+    <span class="section-card__arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-chevronRight"></use></svg></span>
+  </a><a class="section-card section-card--available" href="pinouts.html">
+    <span class="section-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>
+    <span class="section-card__body">
+      <strong>Разъёмы и распиновки</strong>
+      <span>10 подтверждённых распиновок (292 контакта) + 73 схемы разъёмов без подтверждённой распиновки.</span>
+    </span>
+    <span class="section-card__arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-chevronRight"></use></svg></span>
   </a><a class="section-card section-card--available" href="fuses.html">
     <span class="section-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>
     <span class="section-card__body">
@@ -292,11 +320,11 @@
       <span>Кузов, стёкла, двери, сиденья.</span>
     </span>
     <span class="section-card__arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-chevronRight"></use></svg></span>
-  </a><a class="section-card section-card--available" href="faults.html">
+  </a><a class="section-card section-card--available" href="dtc.html">
     <span class="section-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg></span>
     <span class="section-card__body">
       <strong>Диагностика неисправностей</strong>
-      <span>24 типовые неисправности с симптомами и диагностикой.</span>
+      <span>98 кодов DTC, 9 диагностических процедур и 24 типовые неисправности.</span>
     </span>
     <span class="section-card__arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-chevronRight"></use></svg></span>
   </a><a class="section-card section-card--available" href="docs.html">
@@ -362,34 +390,6 @@
     <span class="section-card__body">
       <strong>Система управления двигателем</strong>
       <span>ЭСУД, датчики и исполнительные механизмы описаны в разделах двигателя и электрики.</span>
-    </span>
-    <span class="section-card__arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-chevronRight"></use></svg></span>
-  </a><a class="section-card section-card--partial" href="search.html?q=ЭБУ">
-    <span class="section-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-warning"></use></svg></span>
-    <span class="section-card__body">
-      <strong>Электронные блоки управления</strong>
-      <span>Контроллер Bosch M7.9.7 упоминается в истории и данных; отдельного раздела нет.</span>
-    </span>
-    <span class="section-card__arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-chevronRight"></use></svg></span>
-  </a><a class="section-card section-card--partial" href="search.html?q=датчик">
-    <span class="section-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-warning"></use></svg></span>
-    <span class="section-card__body">
-      <strong>Датчики</strong>
-      <span>Датчики есть в системах, но единого каталога с распиновками пока нет.</span>
-    </span>
-    <span class="section-card__arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-chevronRight"></use></svg></span>
-  </a><a class="section-card section-card--partial" href="search.html?q=клапан">
-    <span class="section-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-warning"></use></svg></span>
-    <span class="section-card__body">
-      <strong>Исполнительные механизмы</strong>
-      <span>Описаны отдельные исполнительные механизмы в системах.</span>
-    </span>
-    <span class="section-card__arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-chevronRight"></use></svg></span>
-  </a><a class="section-card section-card--partial" href="connectors.html">
-    <span class="section-card__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-warning"></use></svg></span>
-    <span class="section-card__body">
-      <strong>Разъёмы и распиновки</strong>
-      <span>73 оригинальные схемы разъёмов; подтверждённых распиновок контактов в базе нет.</span>
     </span>
     <span class="section-card__arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-chevronRight"></use></svg></span>
   </a><a class="section-card section-card--partial" href="search.html?q=комбинация приборов">

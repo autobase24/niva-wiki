@@ -84,7 +84,8 @@
   };
 
   var INTENTS = [
-    { id: 'pinout', re: /(распинов|пин\b|контакт|вывод|разъ[её]м|разъем|жгут)/i, kinds: { connector: 3, scheme: 1 } },
+    { id: 'dtc', re: /(P\d{4}|код ошибки|коды ошибок|dtc|ошибк[аи] ЭСУД)/i, kinds: { dtc: 4 } },
+    { id: 'pinout', re: /(распинов|пин\b|контакт|вывод|разъ[её]м|разъем|жгут)/i, kinds: { pinout: 4, connector: 2 } },
     { id: 'fuse', re: /(предохран|реле|монтажн|блок предохранит)/i, kinds: { fuse: 4, scheme: 1 } },
     { id: 'scheme', re: /(схем|электросхем|проводк|жгут|электрическ)/i, kinds: { scheme: 2.5, connector: 1.5, diagram: 2 } },
     { id: 'fault', re: /(не запуск|не работ|не включ|троит|глохн|перегрев|ошибк|стук|шум|течь|теч|дым|зарядк|стартер|бензонасос|вентилятор|датчик|неисправ)/i, kinds: { fault: 3, procedure: 1 } },
@@ -141,6 +142,44 @@
   function statusBadge(status) {
     var s = statusInfo(status);
     return '<span class="ai-badge ai-badge--' + s.tone + '" title="' + escapeHtml(s.label) + '">' + escapeHtml(s.short) + '</span>';
+  }
+
+  function markdownLite(text) {
+    var html = escapeHtml(text);
+    // Жирный текст
+    html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+    // Инлайновый код
+    html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
+    var lines = html.split(/\n+/);
+    var out = [];
+    var inList = false;
+    lines.forEach(function (line) {
+      var trimmed = line.trim();
+      if (/^[-*•]\s+/.test(trimmed)) {
+        if (!inList) { out.push('<ul>'); inList = true; }
+        out.push('<li>' + trimmed.replace(/^[-*•]\s+/, '') + '</li>');
+      } else {
+        if (inList) { out.push('</ul>'); inList = false; }
+        if (trimmed) out.push('<p>' + trimmed + '</p>');
+      }
+    });
+    if (inList) out.push('</ul>');
+    return out.join('');
+  }
+
+  function renderBackendAnswer(data) {
+    var html = markdownLite(String(data.answer || ''));
+    var list = Array.isArray(data.citations) ? data.citations : (Array.isArray(data.sources) ? data.sources : []);
+    if (list.length) {
+      html += '<div class="ai-cite">Источники: ' + list.slice(0, 4).map(function (s, i) {
+        var label = (i + 1) + '. ' + escapeHtml(s.title || 'Источник');
+        if (s.url) return '<a href="' + escapeHtml(root + String(s.url).replace(/^\//, '')) + '">' + label + '</a>';
+        return label;
+      }).join(' · ');
+      if (list[0].statusLabel) html += ' · ' + statusBadge(list[0].status);
+      html += '</div>';
+    }
+    return html;
   }
 
   function sourceLine(chunks) {
@@ -372,7 +411,41 @@
     return html;
   }
 
+  function answerDtc(matches) {
+    var list = matches.filter(function (m) { return m.chunk.kind === 'dtc'; }).slice(0, 5);
+    if (!list.length) return null;
+    var html = '<p>Подтверждённые коды неисправностей:</p><ul>';
+    list.forEach(function (m) {
+      var ex = m.chunk.extra || {};
+      html += '<li><strong>' + escapeHtml(ex.code || m.chunk.title) + '</strong> — ' + escapeHtml(m.chunk.title.replace(/^[A-Z]\d{4}\s*—\s*/, '')) +
+        (ex.category ? '. Категория: ' + escapeHtml(ex.category) : '') + '</li>';
+    });
+    html += '</ul>' + citeBlock(list.map(function (m) { return m.chunk; })) + chunkLinks(list.map(function (m) { return m.chunk; }), 3);
+    html += '<p class="ai-disclaimer">Код указывает на цепь/систему, а не обязательно на конкретную деталь. Проверяйте по официальной методике; при отсутствии опыта обратитесь к специалисту.</p>';
+    return html;
+  }
+
   function answerPinout(matches, query) {
+    var pins = matches.filter(function (m) { return m.chunk.kind === 'pinout'; });
+    var genericWords = ['распинов', 'разъем', 'разъема', 'разъём', 'разъёма', 'контакт', 'контакты', 'пин', 'вывод', 'выводы', 'схем', 'схема', 'жгут', 'года', 'год', 'версия', 'версии'];
+    var specificPinTokens = tokensOf(query).filter(function (t) { return !genericWords.some(function (g) { return t.indexOf(g) === 0; }) && !/^\d+$/.test(t); });
+    var specificPins = pins.filter(function (m) {
+      var hay = normalize(m.chunk.title + ' ' + m.chunk.text);
+      return specificPinTokens.every(function (t) { return hay.indexOf(stem(t)) !== -1 || hay.indexOf(t) !== -1; });
+    });
+    if (pins.length && specificPinTokens.length && specificPins.length) {
+      var qPin = (query.match(/(?:контакт|пин|вывод)\s*(\d{1,3})/i) || [])[1];
+      var filtered = qPin ? specificPins.filter(function (m) { return String(m.chunk.extra && m.chunk.extra.pin) === qPin; }) : specificPins;
+      var list = (filtered.length ? filtered : specificPins).slice(0, 10);
+      var html = '<p>Подтверждённые контакты по материалам энциклопедии:</p><ul>';
+      list.forEach(function (m) {
+        var ex = m.chunk.extra || {};
+        html += '<li><strong>' + escapeHtml(ex.connectorTitle || '') + '</strong>, контакт ' + escapeHtml(String(ex.pin)) + ': ' + escapeHtml(ex.signal || '—') + (ex.wire ? ' (провод: ' + escapeHtml(ex.wire) + ')' : '') + '</li>';
+      });
+      html += '</ul>' + citeBlock(list.map(function (m) { return m.chunk; })) + chunkLinks(list.map(function (m) { return m.chunk; }), 3);
+      html += '<p class="ai-disclaimer">Цвета проводов и контакты без подтверждения в таблицах не указываются. Сверяйте номер ЭБУ и жгут по документации.</p>';
+      return html;
+    }
     var connectors = matches.filter(function (m) { return m.chunk.kind === 'connector'; }).slice(0, 6);
     if (!connectors.length) return null;
     var generic = ['разъем', 'разъема', 'разъём', 'разъёма', 'распиновк', 'распиновка', 'пин', 'контакт', 'контакты', 'вывод', 'выводы', 'схем', 'схема', 'соединен', 'года', 'год', 'версии', 'версия'];
@@ -384,7 +457,7 @@
       return specificTokens.every(function (t) { return hay.indexOf(stem(t)) !== -1 || hay.indexOf(t) !== -1; });
     });
     if (!specific.length) return null;
-    var html = '<p>В энциклопедии есть схемы разъёмов и соединений, но подтверждённой распиновки контактов для них в текущей базе нет.</p><ul>';
+    var html = '<p>Подтверждённой таблицы контактов для этого разъёма в энциклопедии нет. Есть изображение/схема разъёма:</p><ul>';
     specific.slice(0, 4).forEach(function (m) {
       html += '<li><a href="' + escapeHtml(root + m.chunk.url + (m.chunk.anchor ? '#' + m.chunk.anchor : '')) + '">' + escapeHtml(m.chunk.title) + '</a></li>';
     });
@@ -571,6 +644,7 @@
     var html = null;
     if (intent) {
       if (intent.id === 'fuse') html = answerFuse(matches);
+      if (!html && intent.id === 'dtc') html = answerDtc(matches);
       if (!html && intent.id === 'pinout') html = answerPinout(matches, query);
       if (!html && intent.id === 'fault') html = answerFault(matches);
       if (!html && intent.id === 'scheme') html = answerScheme(matches, intent);
@@ -643,13 +717,10 @@
       return r.json();
     }).then(function (data) {
       if (!data || !data.answer) return null;
-      var html = '<p>' + escapeHtml(data.answer).replace(/\n/g, '</p><p>') + '</p>';
-      if (Array.isArray(data.sources) && data.sources.length) {
-        html += '<div class="ai-cite">' + data.sources.slice(0, 3).map(function (s) {
-          return s.url ? '<a href="' + escapeHtml(s.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(s.title || 'Источник') + '</a>' : escapeHtml(s.title || '');
-        }).join(' · ') + '</div>';
-      }
-      return html;
+      var mode = $('[data-ai-mode]');
+      if (mode) mode.textContent = data.mode === 'llm' ? 'AI-бэкенд · генеративный режим' : 'AI-бэкенд · ответ по базе';
+      if (!data.found) logGap(question, detectIntent(question), classifyMissing(detectIntent(question), question));
+      return renderBackendAnswer(data);
     }).catch(function () {
       var mode = $('[data-ai-mode]');
       if (mode) mode.textContent = 'AI-бэкенд недоступен · локальный режим';

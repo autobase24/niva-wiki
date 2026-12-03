@@ -646,3 +646,45 @@
 .not-found__code { font-size: clamp(72px, 14vw, 140px); font-weight: 800; line-height: 1; color: var(--gold); letter-spacing: -0.04em; }
 .not-found h1 { margin: 6px 0 10px; font-size: clamp(22px, 4vw, 34px); }
 .not-found p { max-width: 620px; margin: 0 auto 18px; color: var(--text-2); line-height: 1.6; }
+
+/* ---------- доступность: заметный фокус ---------- */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+.skip-link:focus { outline-offset: 0; }
+
+/* ---------- распиновки, DTC, датчики, легенды ---------- */
+.dtc-list { display: flex; flex-direction: column; gap: 7px; }
+.dtc-card { border: 1px solid var(--line); border-radius: 10px; background: var(--surface); overflow: hidden; }
+.dtc-card summary { display: flex; align-items: center; gap: 9px; padding: 9px 12px; cursor: pointer; list-style: none; }
+.dtc-card summary::-webkit-details-marker { display: none; }
+.dtc-card summary::after { content: '▾'; margin-left: auto; color: var(--text-2); }
+.dtc-card[open] summary { border-bottom: 1px solid var(--line); background: var(--surface-2); }
+.dtc-card summary::after { transform: rotate(0deg); transition: transform .15s ease; }
+.dtc-card[open] summary::after { transform: rotate(180deg); }
+.dtc-card__code { font-family: var(--mono, ui-monospace, monospace); font-weight: 700; color: var(--gold); min-width: 64px; }
+.dtc-card__title { font-size: 12.5px; line-height: 1.4; flex: 1 1 auto; }
+.dtc-card__body { padding: 10px 13px; font-size: 12px; line-height: 1.55; color: var(--text-2); }
+.dtc-card__body p { margin: 0 0 7px; }
+.dtc-card__body strong { color: var(--text); }
+.sensor-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
+.sensor-card { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.sensor-card__head { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+.sensor-card__head h3 { margin: 0 0 5px; font-size: 13px; line-height: 1.35; }
+.sensor-card__meta { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; margin-bottom: 6px; }
+.sensor-card p { margin: 0 0 7px; font-size: 12px; line-height: 1.5; color: var(--text-2); }
+.sensor-card__dl { display: grid; grid-template-columns: minmax(90px, 34%) 1fr; gap: 2px 8px; margin: 0 0 8px; font-size: 11.5px; }
+.sensor-card__dl dt { color: var(--text-3, #8b98a8); }
+.sensor-card__dl dd { margin: 0; color: var(--text-2); }
+.legend-grid { display: flex; flex-direction: column; gap: 12px; }
+.legend-card { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.legend-card__head { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+.legend-card__head h3 { margin: 0 0 4px; font-size: 13px; }
+.legend-card__head h3 a { color: var(--text); text-decoration: none; }
+.legend-card p { margin: 0 0 8px; }
+.legend-details summary { cursor: pointer; font-size: 12px; color: var(--text-2); margin-bottom: 6px; }
+.data-table--compact th, .data-table--compact td { padding: 5px 8px; font-size: 11.5px; }
+.data-table--compact { font-size: 11.5px; }
+.dtc-page .data-table, .pinout-page .data-table { font-size: 12px; }

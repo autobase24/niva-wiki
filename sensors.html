@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Датчики и исполнительные механизмы — Chevrolet Niva · NIVA Wiki</title>
+<meta name="description" content="Датчики, исполнительные механизмы и ЭБУ Chevrolet Niva M7.9.7 с применимостью и источниками.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b1320">
+<meta name="niva-ai-endpoint" content="https://niva-wiki-ai.niva-wiki.workers.dev/api/ask">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/features.css">
+<script>(function(){try{var q=new URLSearchParams(location.search).get('theme');var t=(q==='dark'||q==='light')?q:localStorage.getItem('niva-theme');if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
+
+</head>
+<body class="sensors-page" data-root="">
+<svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="m16 16 4.6 4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.2 12 4l8 7.2V20h-5.2v-5.2H9.2V20H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4.2" cy="6.5" r="1.1" fill="currentColor"/><circle cx="4.2" cy="12" r="1.1" fill="currentColor"/><circle cx="4.2" cy="17.5" r="1.1" fill="currentColor"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4.2 5.8c0-1 .8-1.8 1.8-1.8H19v15H6.3c-1.2 0-2.1.8-2.1 2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.2 19.2c0 1 .9 1.8 2.1 1.8H19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 8.4h7M8 11.4h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="M15.2 6.6a4.2 4.2 0 0 0-5.5 5.1L4 17.4l2.6 2.6 5.7-5.7a4.2 4.2 0 0 0 5.1-5.5l-2.5 2.5-2.2-2.2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-tool" viewBox="0 0 24 24"><path d="M6 20 18.4 7.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M14.8 4l1.6 1.6 1.6-1.6L20 6l-1.6 1.6L20 9.2l-3.4 3.4-4.2-4.2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 20l2.8-2.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-schematic" viewBox="0 0 24 24"><path d="M2.5 12h4l1.6-5 3.4 10 2-5h8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="12" r="1.4" fill="currentColor"/><circle cx="20" cy="12" r="1.4" fill="currentColor"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M6.5 3.5h7L18.5 8v12.5h-12z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 3.8V8.5h4.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 12h6M9 15h6M9 18h4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-warning" viewBox="0 0 24 24"><path d="M12 3.8 21 20H3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 9.5v5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="17.4" r=".9" fill="currentColor"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 11v5.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="7.9" r=".95" fill="currentColor"/></symbol><symbol id="i-chevronRight" viewBox="0 0 24 24"><path d="m9.5 5.5 6.5 6.5-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-chevronDown" viewBox="0 0 24 24"><path d="m5.5 9.5 6.5 6.5 6.5-6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-chevronLeft" viewBox="0 0 24 24"><path d="m14.5 5.5-6.5 6.5 6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-arrowRight" viewBox="0 0 24 24"><path d="M4 12h15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="m13.5 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 6.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 4.5V11h-6.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.4 8.4 0 1 0 20 14.2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.5v11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 19.5h15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-maximize" viewBox="0 0 24 24"><path d="M8.5 3.5h-5v5M15.5 3.5h5v5M15.5 20.5h5v-5M8.5 20.5h-5v-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-zoomIn" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="m15.6 15.6 4.9 4.9M10.8 8v5.6M8 10.8h5.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-zoomOut" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="m15.6 15.6 4.9 4.9M8 10.8h5.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-fit" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="m9 9-4-4M15 9l4-4M15 15l4 4M9 15l-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-filter" viewBox="0 0 24 24"><path d="M3.5 5.5h17l-6.6 7.7v6.3l-3.8 2v-8.3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 7.4V12l3.2 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3.5 8.5 4.5L12 12.5 3.5 8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="m3.5 12.5 8.5 4.5 8.5-4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="m3.5 16.6 8.5 4.5 8.5-4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13.8a4.5 4.5 0 0 0 6.4 0l2.1-2.1a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 10.2a4.5 4.5 0 0 0-6.4 0l-2.1 2.1a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-key" viewBox="0 0 24 24"><circle cx="15.5" cy="8.5" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="m12.5 11.5-8 8M7.5 16.5l2 2M5.5 18.5l2 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M19.2 4.8 11 13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 14v5.5H4.5V6H10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 17.5a8.5 8.5 0 1 1 16 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 17.5 16 10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="17.5" r="1.5" fill="currentColor"/></symbol><symbol id="i-torque" viewBox="0 0 24 24"><path d="M4 16.5h9.5v5H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 19h4.2a2.3 2.3 0 0 0 0-4.6H14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.5 4.5v7M5.2 6.8 7.5 4.5l2.3 2.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 7.5h7.5l2-1.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-boltFastener" viewBox="0 0 24 24"><path d="M12 3.2 18.5 7v8L12 18.8 5.5 15V7z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.8 7.2 12 11l6.2-3.8M12 11v7.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-engine" viewBox="0 0 24 24"><rect x="5" y="8" width="9" height="9" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 8V5.5h4V8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 11.5H2.8M14 11.5h2.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.5 17v2.5h7V17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 9.5h2.2v4H18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-fuel" viewBox="0 0 24 24"><rect x="3.5" y="9" width="10" height="11" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 13h4.5v5h-3.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 13V8.5h-2.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.5 12.5c1.6 2 1.6 3.2 0 4-1.6-.8-1.6-2 0-4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-cooler" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.2 8v8M10.2 8v8M13.8 8v8M16.8 8v8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 4.5V2.8M18 21.2v-1.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-gearbox" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 4.5v3M12 16.5v3M4.5 12h3M16.5 12h3M6.7 6.7l2.1 2.1M15.2 15.2l2.1 2.1M17.3 6.7l-2.1 2.1M8.8 15.2l-2.1 2.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-transfer" viewBox="0 0 24 24"><rect x="4.5" y="8" width="15" height="9" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8.5" cy="12.5" r="2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="15.5" cy="12.5" r="2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 8V4.2l3-1.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 10.5V8M15.5 14.5V17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 17v2.2M15.5 17v2.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-axle" viewBox="0 0 24 24"><path d="M3 12h18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="5.8" cy="12" r="2.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18.2" cy="12" r="2.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 9.6V7M12 17v-2.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-suspension" viewBox="0 0 24 24"><path d="M7.5 3.5h9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5v2.2l5 1.6-5 1.6 5 1.6-5 1.6 5 1.6-5 1.6v2.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 20.5h10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="20.5" r="1.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-steering" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 14.7V20M9.7 10.8 4.2 8.9M14.3 10.8l5.5-1.9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-brake" viewBox="0 0 24 24"><circle cx="11.5" cy="12" r="7.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="11.5" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.6 6.3c2 .8 3.3 2.9 3.3 5.7s-1.3 4.9-3.3 5.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="11.5" cy="7.6" r=".8" fill="currentColor"/><circle cx="8" cy="13.8" r=".8" fill="currentColor"/><circle cx="14.6" cy="13.8" r=".8" fill="currentColor"/></symbol><symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13.2 2.8 5 14h5.4l-1 7.2L18.8 10h-5.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-car" viewBox="0 0 24 24"><path d="M3 16.5v-4l2.2-1.2L7.6 6h8.8l2.4 5.3L21 12.5v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 16.5h18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="17.5" r="2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="17.5" r="2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.6 11h8.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-seat" viewBox="0 0 24 24"><path d="M7 20v-3.5h9.5V20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.8 16.5V5.2h4.4v11.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.2 8.2h3.4a1.6 1.6 0 0 1 1.6 1.6v5.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 20h15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2.8 6 9h-4l1 9.4-6-9h4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-thermostat" viewBox="0 0 24 24"><path d="M12 21V9.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="6.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 17.5h13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-oil" viewBox="0 0 24 24"><path d="M12 3.8c3 4 5.2 6.6 5.2 9.5a5.2 5.2 0 0 1-10.4 0c0-2.9 2.2-5.5 5.2-9.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.8 13.7a2.6 2.6 0 0 0 2.4 2.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-plug" viewBox="0 0 24 24"><path d="M7 8.5h10v6H7z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 8.5V4.8M12 8.5V4.8M15 8.5V4.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 14.5v5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-sensor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 2.8v3.4M12 17.8v3.4M2.8 12h3.4M17.8 12h3.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-battery" viewBox="0 0 24 24"><rect x="3.5" y="7" width="17" height="11" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 7V5h3v2M14 7V5h3v2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 12.5h3M15 12.5h3M8.5 11h0M16.5 11h0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 10.5v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-ground" viewBox="0 0 24 24"><path d="M12 3.5v10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.5 13.5h9M9 16.5h6M10.5 19.5h3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-fan" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 12c-3 0-4.5 1.5-4.5 3.5S9 19 12 19M12 12c0-3-1.5-4.5-3.5-4.5S5 9 5 12M12 12c3 0 4.5-1.5 4.5-3.5S15 5 12 5M12 12c0 3 1.5 4.5 3.5 4.5S19 15 19 12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-door" viewBox="0 0 24 24"><path d="M5 20.5V6l7-2.5 7 2.5v14.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 7.5 9 18M15 18V9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14" cy="15" r=".9" fill="currentColor"/></symbol><symbol id="i-glass" viewBox="0 0 24 24"><path d="M4 16.5 6.5 5h11L20 16.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 12h11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-light" viewBox="0 0 24 24"><path d="M4 8.5h5.5l4-3v13l-4-3H4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 11.5 6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 7.5c1.6 2.6 1.6 6.4 0 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M19.6 5.5c2.4 3.8 2.4 9.2 0 13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-photo" viewBox="0 0 24 24"><rect x="3.5" y="6.5" width="17" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 6.5 10 4h4l1.5 2.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17.6" cy="9.6" r=".8" fill="currentColor"/></symbol><symbol id="i-pipe" viewBox="0 0 24 24"><path d="M4 6h7a3 3 0 0 1 3 3v6a3 3 0 0 0 3 3h3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 4v4M21.5 16v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<div class="shell">
+<aside class="sidebar" id="sidebar" aria-label="Основная навигация">
+  <div class="sidebar__head">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 44 44"><path d="M22 3 39 12v20L22 41 5 32V12z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 29 18 15h4l4 9 4-9h4l-6 14h-4l-4-9-4 9z" fill="currentColor"/></svg>
+      </span>
+      <span class="brand__text">
+        <strong>NIVA<span class="brand__dot">.</span>WIKI</strong>
+        <small>Chevrolet Niva · 2002–2020</small>
+      </span>
+    </a>
+    <button class="icon-btn sidebar__close" data-nav-close aria-label="Закрыть навигацию"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
+  </div>
+
+  <div class="vehicle-picker" data-vehicle-picker>
+    <div class="vehicle-picker__label">Выбранный автомобиль</div>
+    <div class="vehicle-picker__row">
+      <select class="vehicle-picker__year" data-vehicle-year aria-label="Год выпуска"><option value="2002">2002</option><option value="2003">2003</option><option value="2004">2004</option><option value="2005">2005</option><option value="2006">2006</option><option value="2007">2007</option><option value="2008">2008</option><option value="2009">2009</option><option value="2010">2010</option><option value="2011">2011</option><option value="2012">2012</option><option value="2013">2013</option><option value="2014">2014</option><option value="2015">2015</option><option value="2016">2016</option><option value="2017" selected>2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2020">2020</option></select>
+      <select class="vehicle-picker__config" data-vehicle-config aria-label="Модификация и комплектация"><optgroup label="Первая серия (2002–2004)"><option value="niva-2002-2004-l">2002–2004 · L</option><option value="niva-2002-2004-lc">2002–2004 · LC</option><option value="niva-2002-2004-gls">2002–2004 · GLS</option><option value="niva-2002-2004-glc">2002–2004 · GLC</option></optgroup><optgroup label="2004–2006"><option value="niva-2004-2006-l">2004–2006 · L</option><option value="niva-2004-2006-lc">2004–2006 · LC</option><option value="niva-2004-2006-gls">2004–2006 · GLS</option><option value="niva-2004-2006-glc">2004–2006 · GLC</option></optgroup><optgroup label="2006–2008 (включая FAM-1)"><option value="niva-2006-2008-l">2006–2008 · L</option><option value="niva-2006-2008-lc">2006–2008 · LC</option><option value="niva-2006-2008-gls">2006–2008 · GLS</option><option value="niva-2006-2008-glc">2006–2008 · GLC</option><option value="niva-fam1-2006-2008-glx">2006–2008 · GLX</option></optgroup><optgroup label="2008–2009 (Евро-3)"><option value="niva-2008-2009-l">2008–2009 · L</option><option value="niva-2008-2009-lc">2008–2009 · LC</option><option value="niva-2008-2009-gls">2008–2009 · GLS</option><option value="niva-2008-2009-glc">2008–2009 · GLC</option></optgroup><optgroup label="2009–2011 (рестайлинг Bertone)"><option value="niva-2009-2011-l">2009–2011 · L</option><option value="niva-2009-2011-lc">2009–2011 · LC</option><option value="niva-2009-2011-gls">2009–2011 · GLS</option><option value="niva-2009-2011-glc">2009–2011 · GLC</option></optgroup><optgroup label="2011–2015"><option value="niva-2011-2015-l">2011–2015 · L</option><option value="niva-2011-2015-lc">2011–2015 · LC</option><option value="niva-2011-2015-gls">2011–2015 · GLS</option><option value="niva-2011-2015-glc">2011–2015 · GLC</option><option value="niva-2012-2015-le">2012–2015 · LE</option></optgroup><optgroup label="2015–2016 (Евро-5)"><option value="niva-2015-2016-l">2015–2016 · L</option><option value="niva-2015-2016-lc">2015–2016 · LC</option><option value="niva-2015-2016-gls">2015–2016 · GLS</option><option value="niva-2015-2016-glc">2015–2016 · GLC</option><option value="niva-2015-2016-le">2015–2016 · LE</option><option value="niva-2015-2016-le-plus">2015–2016 · LE+</option></optgroup><optgroup label="2016–2017"><option value="niva-2016-2017-l">2016–2017 · L</option><option value="niva-2016-2017-lc">2016–2017 · LC</option><option value="niva-2016-2016-gls">2016 · GLS</option><option value="niva-2016-2017-glc">2016–2017 · GLC</option><option value="niva-2016-2017-gl">2016–2017 · GL</option><option value="niva-2016-2017-le">2016–2017 · LE</option><option value="niva-2016-2017-le-plus">2016–2017 · LE+</option></optgroup><optgroup label="2017–2019"><option value="niva-2017-2019-l">2017–2019 · L</option><option value="niva-2017-2019-lc" selected>2017–2019 · LC</option><option value="niva-2017-2019-glc">2017–2019 · GLC</option><option value="niva-2017-2019-gl">2017–2019 · GL</option><option value="niva-2017-2019-le">2017–2019 · LE</option><option value="niva-2017-2019-le-plus">2017–2019 · LE+</option></optgroup><optgroup label="2019–2020"><option value="niva-2019-2020-l">2019–2020 · L</option><option value="niva-2019-2020-lc">2019–2020 · LC</option><option value="niva-2019-2020-glc">2019–2020 · GLC</option><option value="niva-2019-2020-le">2019–2020 · LE</option><option value="niva-2019-2020-sl">2019–2020 · SL</option><option value="niva-2019-2019-glc-multimedia">2019 · GLC Multimedia</option><option value="niva-2019-2020-lem">2019–2020 · LEM</option></optgroup></select>
+    </div>
+    <div class="vehicle-picker__title" data-active-vehicle-title>Chevrolet Niva 2017–2019, 1.7 8V, LC</div>
+    <div class="vehicle-picker__actions">
+      <button type="button" class="vehicle-picker__action" data-garage-add title="Добавить в мой гараж"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-plus"></use></svg><span>В гараж</span></button>
+      <a class="vehicle-picker__action" href="vehicles.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg><span>Каталог</span></a>
+      <a class="vehicle-picker__action" href="compare.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-layers"></use></svg><span>Сравнить</span></a>
+    </div>
+    <div class="vehicle-picker__garage" data-garage-list hidden></div>
+  </div>
+
+  <nav class="nav">
+    <div class="nav__group">
+      <span class="nav__label">Обзор</span>
+      <a class="nav-link" href="index.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-home"></use></svg><span>Обзор</span></a><a class="nav-link" href="vehicles.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg><span>Автомобили</span></a><a class="nav-link" href="vehicle.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg><span>Общая информация</span></a><a class="nav-link" href="sections.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-grid"></use></svg><span>Разделы</span></a>
+    </div><div class="nav__group">
+      <span class="nav__label">Устройство</span>
+      <a class="nav-link" href="systems.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-grid"></use></svg><span>Системы</span></a><a class="nav-link" href="components.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-layers"></use></svg><span>Узлы и компоненты</span></a><a class="nav-link is-active" href="sensors.html" aria-current="page"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-sensor"></use></svg><span>Датчики и ЭБУ</span></a><a class="nav-link" href="dtc.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-warning"></use></svg><span>Коды ошибок</span></a><a class="nav-link" href="faults.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-warning"></use></svg><span>Неисправности</span></a>
+    </div><div class="nav__group">
+      <span class="nav__label">Материалы</span>
+      <a class="nav-link" href="schemes.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-schematic"></use></svg><span>Схемы и чертежи</span></a><a class="nav-link" href="connectors.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-plug"></use></svg><span>Разъёмы</span></a><a class="nav-link" href="pinouts.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-list"></use></svg><span>Распиновки</span></a><a class="nav-link" href="scheme-legends.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-book"></use></svg><span>Легенды схем</span></a><a class="nav-link" href="fuses.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-bolt"></use></svg><span>Предохранители и реле</span></a><a class="nav-link" href="procedures.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wrench"></use></svg><span>Работы и инструкции</span></a><a class="nav-link" href="torques.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-torque"></use></svg><span>Моменты затяжки</span></a><a class="nav-link" href="docs.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-book"></use></svg><span>Документация</span></a><a class="nav-link" href="sources.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-link"></use></svg><span>Источники</span></a><a class="nav-link" href="photos.html"><svg class="icon nav-link__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-photo"></use></svg><span>Фотографии</span></a>
+    </div>
+    <div class="nav__group">
+      <div class="nav__label-row">
+        <span class="nav__label">Системы автомобиля</span>
+        <span class="nav__badge">12</span>
+      </div>
+      <a class="nav-sublink" href="systems/engine.html" title="Двигатель">
+      <svg class="icon nav-sublink__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-engine"></use></svg>
+      <span class="nav-sublink__text">Двигатель</span>
+      <span class="nav-sublink__count">3</span>
+    </a><a class="nav-sublink" href="systems/fuel.html" title="Топливная система">
+      <svg class="icon nav-sublink__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-fuel"></use></svg>
+      <span class="nav-sublink__text">Топливная система</span>
+      <span class="nav-sublink__count">3</span>
+    </a><a class="nav-sublink" href="systems/cooling.html" title="Система охлаждения">
+      <svg class="icon nav-sublink__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-cooler"></use></svg>
+      <span class="nav-sublink__text">Система охлаждения</span>
+      <span class="nav-sublink__count">3</span>
+    </a><a class="nav-sublink" href="systems/transmission.html" title="Сцепление и коробка передач">
+      <svg class="icon nav-sublink__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-gearbox"></use></svg>
+      <span class="nav-sublink__text">Сцепление и коробка передач</span>
+      <span class="nav-sublink__count">3</span>
+    </a><a class="nav-sublink" href="systems/transfer.html" title="Раздаточная коробка и карданные валы">
+      <svg class="icon nav-sublink__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-transfer"></use></svg>
+      <span class="nav-sublink__text">Раздаточная коробка и карданные валы</span>
+      <span class="nav-sublink__count">3</span>
+    </a><a class="nav-sublink" href="systems/axles.html" title="Мосты и колёса">
+      <svg class="icon nav-sublink__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-axle"></use></svg>
+      <span class="nav-sublink__text">Мосты и колёса</span>
+      <span class="nav-sublink__count">4</span>
+    </a><a class="nav-sublink" href="systems/suspension.html" title="Подвеска">
+      <svg class="icon nav-sublink__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-suspension"></use></svg>
+      <span class="nav-sublink__text">Подвеска</span>
+      <span class="nav-sublink__count">3</span>
+    </a><a class="nav-sublink" href="systems/steering.html" title="Рулевое управление">
+      <svg class="icon nav-sublink__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-steering"></use></svg>
+      <span class="nav-sublink__text">Рулевое управление</span>
+      <span class="nav-sublink__count">3</span>
+    </a><a class="nav-sublink" href="systems/brakes.html" title="Тормозная система">
+      <svg class="icon nav-sublink__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-brake"></use></svg>
+      <span class="nav-sublink__text">Тормозная система</span>
+      <span class="nav-sublink__count">4</span>
+    </a><a class="nav-sublink" href="systems/electrical.html" title="Электрооборудование">
+      <svg class="icon nav-sublink__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-bolt"></use></svg>
+      <span class="nav-sublink__text">Электрооборудование</span>
+      <span class="nav-sublink__count">4</span>
+    </a><a class="nav-sublink" href="systems/body.html" title="Кузов">
+      <svg class="icon nav-sublink__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg>
+      <span class="nav-sublink__text">Кузов</span>
+      <span class="nav-sublink__count">3</span>
+    </a><a class="nav-sublink" href="systems/interior.html" title="Салон и отопитель">
+      <svg class="icon nav-sublink__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-seat"></use></svg>
+      <span class="nav-sublink__text">Салон и отопитель</span>
+      <span class="nav-sublink__count">3</span>
+    </a>
+    </div>
+  </nav>
+
+  <div class="sidebar__foot">
+    <a class="sidebar__foot-link" href="about.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg><span>О проекте и данных</span></a>
+    <button class="theme-toggle" data-theme-toggle type="button" aria-pressed="false">
+      <svg class="icon theme-toggle__moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-moon"></use></svg><svg class="icon theme-toggle__sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-sun"></use></svg>
+      <span data-theme-label>Тёмная тема</span>
+    </button>
+    <div class="sidebar__version">Версия 1.0.0 · 2026-12-02</div>
+  </div>
+</aside>
+<div class="workspace">
+<header class="topbar">
+  <button class="icon-btn topbar__menu" data-nav-open aria-label="Открыть навигацию" aria-controls="sidebar"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg></button>
+  <nav class="crumbs" aria-label="Хлебные крошки">
+    <ol>
+      <li class="crumbs__home"><a href="index.html" aria-label="Главная"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-home"></use></svg></a></li>
+      <li><a href="systems.html">Системы</a></li><li><span aria-current="page">Датчики и ЭБУ</span></li>
+    </ol>
+  </nav>
+  <div class="topbar__spacer"></div>
+  <form class="search" id="site-search" role="search" action="search.html" method="get" autocomplete="off">
+    <svg class="icon search__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg>
+    <input class="search__input" type="search" name="q" placeholder="Поиск по энциклопедии…" aria-label="Поиск по энциклопедии" data-search-input>
+    <button class="search__clear" type="button" data-search-clear aria-label="Очистить поиск"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
+    <button class="search__submit" type="submit" aria-label="Найти"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-arrowRight"></use></svg></button>
+    <div class="search-panel" data-search-panel hidden></div>
+  </form>
+  <button class="ai-launch" type="button" data-ai-open aria-haspopup="dialog" aria-controls="ai-panel"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg><span>AI-помощник</span></button>
+  <a class="topbar__docs" href="docs.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-book"></use></svg><span>Документация</span></a>
+</header>
+<div class="config-banner" data-config-banner hidden>
+  <svg class="icon config-banner__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg>
+  <span class="config-banner__text" data-config-banner-text></span>
+  <a class="config-banner__link" href="vehicles.html">Изменить</a>
+</div>
+<main id="main" class="page">
+<header class="page-head">
+  <div class="page-head__text">
+    <div class="eyebrow">ЭСУД · датчики и исполнительные механизмы</div>
+    <h1>Датчики, исполнительные механизмы и ЭБУ</h1>
+    <p class="page-head__lead">29 подтверждённых позиций по официальным руководствам M7.9.7. Для датчиков и исполнительных механизмов каталожные номера и производители в источниках не подтверждены — они не выдумываются и помечены прочерком.</p>
+    <div class="meta-row"><span class="meta-row__item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-sensor"></use></svg> 29 позиций</span><span class="meta-row__item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-engine"></use></svg> ЭСУД M7.9.7</span><span class="meta-row__item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-book"></use></svg> с источниками и статусами</span></div>
+  </div>
+  
+</header>
+  <div class="callout callout--warning">
+    <div class="callout__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-warning"></use></svg></div>
+    <div class="callout__body"><strong>Осторожно</strong><p>Проверка датчиков и исполнительных механизмов требует мультиметра/диагностического оборудования и соблюдения мер безопасности. Не подавайте питание на непроверенные цепи. При отсутствии опыта обратитесь к специалисту.</p></div>
+  </div>
+  <div class="filter-panel" data-filterable>
+    <div class="filter-row">
+      <div class="filter-chips">
+        <button class="chip is-active" type="button" data-filter-chip data-filter-key="type" data-filter-value="">Все<span class="count">29</span></button>
+        <button class="chip" type="button" data-filter-chip data-filter-key="type" data-filter-value="sensor">Датчики<span class="count"></span></button><button class="chip" type="button" data-filter-chip data-filter-key="type" data-filter-value="actuator">Исполнительные механизмы<span class="count"></span></button><button class="chip" type="button" data-filter-chip data-filter-key="type" data-filter-value="ecu">ЭБУ<span class="count"></span></button>
+      </div>
+      <div class="filter-search">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg>
+        <input type="search" placeholder="Название, функция, расположение…" data-filter-text aria-label="Поиск по датчикам">
+        <button type="button" class="filter-search__clear" data-filter-clear aria-label="Очистить"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
+      </div>
+      <button class="btn btn--sm btn--ghost filter-reset" type="button" data-filter-reset><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg> Сбросить</button>
+      <span class="result-count" data-filter-count>29 из 29</span>
+    </div>
+  </div>
+  <div class="sensor-grid"><article class="sensor-card" id="ecu-m797-euro34" data-filter-item data-type="ecu" data-search="контроллер bosch m7.9.7 2123-1411020-30 / 2123-1411020-40 центральный блок управления эсуд: обработка сигналов датчиков, управление форсунками, зажиганием, рхх, нагревателями дк, клапаном продувки адсорбера, реле бензонасоса, вентиляторов, стартера и кондиционера; бортовая диагностика, хранение кодов и адаптаций, обмен по к-линии с диагностическим прибором и апс. в салоне в зоне ног пассажира, закреплён на щитке передка (рис. 1.1-02 руководства 2009 г.). 2123-1411020-30 (евро-3); 2123-1411020-40 (евро-4) bosch m7.9.7 2123-1411020-30 (евро-3) / 2123-1411020-40 (евро-4); chevrolet niva 1.7 8v; точная привязка к году — по маркировке эбу/vin (руководство 2009 г.)">
+    <div class="sensor-card__head"><h3>Контроллер Bosch M7.9.7 2123-1411020-30 / 2123-1411020-40</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">ЭБУ</span><span class="part-badge">2123-1411020-30 (Евро-3); 2123-1411020-40 (Евро-4)</span></div>
+    <p>Центральный блок управления ЭСУД: обработка сигналов датчиков, управление форсунками, зажиганием, РХХ, нагревателями ДК, клапаном продувки адсорбера, реле бензонасоса, вентиляторов, стартера и кондиционера; бортовая диагностика, хранение кодов и адаптаций, обмен по К-линии с диагностическим прибором и АПС.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>В салоне в зоне ног пассажира, закреплён на щитке передка (рис. 1.1-02 руководства 2009 г.).</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-30 (Евро-3) / 2123-1411020-40 (Евро-4); Chevrolet Niva 1.7 8V; точная привязка к году — по маркировке ЭБУ/VIN (руководство 2009 г.)</dd>
+      
+      <dt>Значения</dt><dd>[&quot;81-контактный разъём&quot;,&quot;Питание: контакты «12», «13», «44», «63»; масса — «3», «51», «53», «61», «80»&quot;]</dd>
+      <dt>Производитель</dt><dd>Bosch</dd>
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 2 (титул/обозначения), 6–7, 30, 40–42</li><li><a href="https://www.bosch-repair-service.com/en/engine-control-unit/bosch/m7-9-7-0261201182001/en/welcome/en/category/abs-and-esp-control-unit/" target="_blank" rel="noopener noreferrer">Bosch Repair Service — ЭБУ M7.9.7, номер изготовителя 0 261 201 182; применимость CHEVROLET Niva 1.7i 58,5 кВт (01/2006 →, 09/2002 →)</a>, карточка продукта (M7.9.7, 0 261 201 182)</li></ul></div>
+  </article><article class="sensor-card" id="ecu-m797-euro2" data-filter-item data-type="ecu" data-search="контроллер bosch m7.9.7 2123-1411020-90 блок управления эсуд под нормы евро-2 (2006 г.): распределённый впрыск, зажигание, холостой ход, диагностика; обмен с диагностическим прибором dst-2m. в салоне, на щитке передка (расположение для m7.9.7 — руководство 2009 г., рис. 1.1-02; для евро-2 см. разд. 1.1 руководства 2006 г.). 2123-1411020-90 bosch m7.9.7 2123-1411020-90, chevrolet niva 1.7 8v, нормы евро-2 (руководство 2006 г., состояние на октябрь 2006 г.)">
+    <div class="sensor-card__head"><h3>Контроллер Bosch M7.9.7 2123-1411020-90</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">ЭБУ</span><span class="part-badge">2123-1411020-90</span></div>
+    <p>Блок управления ЭСУД под нормы Евро-2 (2006 г.): распределённый впрыск, зажигание, холостой ход, диагностика; обмен с диагностическим прибором DST-2M.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>В салоне, на щитке передка (расположение для M7.9.7 — руководство 2009 г., рис. 1.1-02; для Евро-2 см. разд. 1.1 руководства 2006 г.).</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90, Chevrolet Niva 1.7 8V, нормы Евро-2 (руководство 2006 г., состояние на октябрь 2006 г.)</dd>
+      
+      <dt>Значения</dt><dd>[&quot;81-контактный разъём&quot;]</dd>
+      <dt>Производитель</dt><dd>Bosch</dd>
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://drivermanuals.ru/lib/niva-shevrole-sistema-upravlenia-dvigatelem-evro2.html" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-2 (контроллер М7.9.7 2123-1411020-90). Руководство по диагностике и ремонту. — 2006. — 183 с.</a>, с. 1–2 (обложка/введение), разд. 2.6</li></ul></div>
+  </article><article class="sensor-card" id="ecu-me17971" data-filter-item data-type="ecu" data-search="контроллер bosch me17.9.71 21230-1411020-50 (0 261 s08 701) — поздний евро-5 блок управления эсуд поздних chevrolet niva (2015–2020) с электронной педалью газа и электронным дросселем, нормы евро-5; прошивка 10sw003177. не подтверждено официальной документацией (предположительно зона пассажира/щиток передка — требует проверки). 21230-1411020-50 (в карточках магазинов встречается также 2123-1411020-50); bosch 0 261 s08 701 bosch chevrolet niva 1.7, евро-5, с электронным дросселем (2015–2020) — по неофициальным источникам; официального руководства не найдено">
+    <div class="sensor-card__head"><h3>Контроллер Bosch ME17.9.71 21230-1411020-50 (0 261 S08 701) — поздний Евро-5</h3><span class="status-badge status-badge--amber" title="Требует дополнительной проверки">Требует проверки</span></div>
+    <div class="sensor-card__meta"><span class="badge">ЭБУ</span><span class="part-badge">21230-1411020-50 (в карточках магазинов встречается также 2123-1411020-50); Bosch 0 261 S08 701</span></div>
+    <p>Блок управления ЭСУД поздних Chevrolet Niva (2015–2020) с электронной педалью газа и электронным дросселем, нормы Евро-5; прошивка 10SW003177.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>Не подтверждено официальной документацией (предположительно зона пассажира/щиток передка — требует проверки).</dd>
+      <dt>Применимость</dt><dd>Chevrolet Niva 1.7, Евро-5, с электронным дросселем (2015–2020) — по неофициальным источникам; официального руководства не найдено</dd>
+      
+      <dt>Значения</dt><dd>[]</dd>
+      <dt>Производитель</dt><dd>Bosch</dd>
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://club.motor-master.ru/viewtopic.php?p=224034" target="_blank" rel="noopener noreferrer">Контроллер BOSCH ME17.9.71 / 21230-1411020-50 (0 261 S08 701), прошивка 10SW003177 «Нива-Шевроле 1.7L Евро-5» — форум Motor-Master, карточки магазинов</a>, сообщения форума, карточка товара</li></ul></div>
+  </article><article class="sensor-card" id="dmrv" data-filter-item data-type="sensor" data-search="датчик массового расхода воздуха (дмрв) термоанемометрического типа измеряет массовый расход воздуха; по сигналу эбу рассчитывает длительность импульса впрыска и нагрузку. встроенный датчик температуры воздуха (дтв). между воздушным фильтром и шлангом впускной трубы (рис. 1.1-03, 1.1-04 руководства 2009 г.); крепится двумя винтами к крышке воздушного фильтра (момент 3–5 н·м).   m7.9.7 2123-1411020-90/-30/-40 (евро-2/3/4), chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Датчик массового расхода воздуха (ДМРВ) термоанемометрического типа</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">датчик</span></div>
+    <p>Измеряет массовый расход воздуха; по сигналу ЭБУ рассчитывает длительность импульса впрыска и нагрузку. Встроенный датчик температуры воздуха (ДТВ).</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>Между воздушным фильтром и шлангом впускной трубы (рис. 1.1-03, 1.1-04 руководства 2009 г.); крепится двумя винтами к крышке воздушного фильтра (момент 3–5 Н·м).</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40 (Евро-2/3/4), Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Аналоговый, напряжение постоянного тока: 1…5 В при прямом потоке воздуха; 0…1 В при обратном потоке. Прибор отображает расход в кг/ч.</dd>
+      <dt>Значения</dt><dd>[&quot;При неисправности цепи ДМРВ ЭБУ рассчитывает расход по оборотам и положению дросселя.&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 7–8</li><li><a href="https://drivermanuals.ru/lib/niva-shevrole-sistema-upravlenia-dvigatelem-evro2.html" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-2 (контроллер М7.9.7 2123-1411020-90). Руководство по диагностике и ремонту. — 2006. — 183 с.</a>, разд. 1.1 (ДМРВ)</li></ul></div>
+  </article><article class="sensor-card" id="dtv" data-filter-item data-type="sensor" data-search="датчик температуры впускного воздуха (дтв), встроенный в дмрв измеряет температуру воздуха на впуске; используется для коррекции топливоподачи. при неисправности цепи эбу подставляет фиксированное значение 33 °c. чувствительный элемент в потоке воздуха внутри дмрв (между воздушным фильтром и впускной трубой).   m7.9.7 2123-1411020-30/-40 (руководство 2009 г.); аналогично для -90">
+    <div class="sensor-card__head"><h3>Датчик температуры впускного воздуха (ДТВ), встроенный в ДМРВ</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">датчик</span></div>
+    <p>Измеряет температуру воздуха на впуске; используется для коррекции топливоподачи. При неисправности цепи ЭБУ подставляет фиксированное значение 33 °C.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>Чувствительный элемент в потоке воздуха внутри ДМРВ (между воздушным фильтром и впускной трубой).</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-30/-40 (руководство 2009 г.); аналогично для -90</dd>
+      <dt>Сигнал</dt><dd>Аналоговый, 0…5 В (термистор).</dd>
+      <dt>Значения</dt><dd>[&quot;Сопротивление ДТВ от температуры (табл. 1.1-01, ±10 %): −40 °C — 39,2 кОм; −30 °C — 23 кОм; −20 °C — 13,9 кОм; −10 °C — 8,6 кОм&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 7–8, табл. 1.1-01</li></ul></div>
+  </article><article class="sensor-card" id="dpdz" data-filter-item data-type="sensor" data-search="датчик положения дроссельной заслонки (дпдз) потенциометр, информирует эбу об угле открытия дроссельной заслонки; используется для расчёта впрыска, уоз и управления рхх. не регулируется: эбу принимает минимальное напряжение на хх за 0 %. сбоку на дроссельном патрубке напротив рычага управления дроссельной заслонкой (рис. 1.1-05, 1.1-06).   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Датчик положения дроссельной заслонки (ДПДЗ)</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">датчик</span></div>
+    <p>Потенциометр, информирует ЭБУ об угле открытия дроссельной заслонки; используется для расчёта впрыска, УОЗ и управления РХХ. Не регулируется: ЭБУ принимает минимальное напряжение на ХХ за 0 %.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>Сбоку на дроссельном патрубке напротив рычага управления дроссельной заслонкой (рис. 1.1-05, 1.1-06).</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Аналоговый, 0…5 В (потенциометр; питание 5 В, общий — масса).</dd>
+      <dt>Значения</dt><dd>[&quot;Закрытая заслонка: 0,3…0,7 В&quot;,&quot;Полностью открытая (76…81 % по прибору): 4,05…4,75 В (в процедуре установки указано 4,1…5 В — расхождение, см. diagnostics.json/conflicts)&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 8</li><li><a href="https://drivermanuals.ru/lib/niva-shevrole-sistema-upravlenia-dvigatelem-evro2.html" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-2 (контроллер М7.9.7 2123-1411020-90). Руководство по диагностике и ремонту. — 2006. — 183 с.</a>, разд. 1.1 (ДПДЗ)</li></ul></div>
+  </article><article class="sensor-card" id="dtozh" data-filter-item data-type="sensor" data-search="датчик температуры охлаждающей жидкости (дтож) термистор (ntc): по падению напряжения эбу рассчитывает температуру ож для управления впрыском, зажиганием, хх и вентиляторами. при неисправности цепи эбу включает вентилятор и рассчитывает температуру по резервному алгоритму. в потоке ож на отводящем патрубке охлаждающей жидкости на головке цилиндров (рис. 1.1-07, 1.1-08). момент затяжки 9,3–15 н·м.   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Датчик температуры охлаждающей жидкости (ДТОЖ)</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">датчик</span></div>
+    <p>Термистор (NTC): по падению напряжения ЭБУ рассчитывает температуру ОЖ для управления впрыском, зажиганием, ХХ и вентиляторами. При неисправности цепи ЭБУ включает вентилятор и рассчитывает температуру по резервному алгоритму.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>В потоке ОЖ на отводящем патрубке охлаждающей жидкости на головке цилиндров (рис. 1.1-07, 1.1-08). Момент затяжки 9,3–15 Н·м.</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Аналоговый: датчик подключён к входу ЭБУ с внутренним источником +5 В через резистор около 2 кОм; высокое напряжение на холодном двигателе, низкое — на прогретом.</dd>
+      <dt>Значения</dt><dd>[&quot;Сопротивление от температуры (табл. 1.1-02, ориентировочно): −40 °C — 100 700 Ом; −30 — 52 700; −20 — 28 680; −15 — 21 450; −10 — 16 180; −4 — 12 300; 0 — 9 420; +5 — 7 280; +10 — 5 670; +15 — 4 450; +20 — 3 520; +25 — 2 796; +30 — 2 238; +35 — 1 802; +40 — 1 459; +45 — 1 188; +50 — 973; +60 — 667; +70 — 467; +80 — 332; +90 — 241; +100 — 177 Ом&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 8–9, табл. 1.1-02</li><li><a href="https://drivermanuals.ru/lib/niva-shevrole-sistema-upravlenia-dvigatelem-evro2.html" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-2 (контроллер М7.9.7 2123-1411020-90). Руководство по диагностике и ремонту. — 2006. — 183 с.</a>, разд. 1.1 (ДТОЖ), табл. 1.1-02</li></ul></div>
+  </article><article class="sensor-card" id="dd" data-filter-item data-type="sensor" data-search="датчик детонации (дд) пьезокерамический датчик: регистрирует вибрации блока цилиндров; эбу корректирует уоз по цилиндрам для гашения детонации. при неисправности — код и переход на пониженный уоз. на верхней части блока цилиндров (рис. 1.1-09, 1.1-10); болт крепления — момент 10,4–24,2 н·м.   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Датчик детонации (ДД)</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">датчик</span></div>
+    <p>Пьезокерамический датчик: регистрирует вибрации блока цилиндров; ЭБУ корректирует УОЗ по цилиндрам для гашения детонации. При неисправности — код и переход на пониженный УОЗ.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>На верхней части блока цилиндров (рис. 1.1-09, 1.1-10); болт крепления — момент 10,4–24,2 Н·м.</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Переменное напряжение, амплитуда и частота соответствуют вибрациям двигателя; нормализованный уровень отображается параметром RKRN (В).</dd>
+      <dt>Значения</dt><dd>[&quot;Типовые значения RKRN: зажигание включено 4,1 В; ХХ 0,5–1,3 В; 3000 мин⁻¹ 3,6–4,4 В (табл. 2.4-01). Норм сопротивления в руководстве нет.&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 9–10, 39</li></ul></div>
+  </article><article class="sensor-card" id="udk" data-filter-item data-type="sensor" data-search="управляющий датчик кислорода (удк, лямбда-зонд до нейтрализатора) обратная связь по составу смеси: генерирует напряжение в зависимости от наличия кислорода в ог; используется для замкнутого контура регулирования топливоподачи. имеет встроенный подогреватель. в приёмной трубе системы выпуска до нейтрализатора (рис. 1.1-11, 1.1-12); момент затяжки 25–45 н·м.   m7.9.7 2123-1411020-90/-30/-40 (евро-2/3/4), chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Управляющий датчик кислорода (УДК, лямбда-зонд до нейтрализатора)</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">датчик</span></div>
+    <p>Обратная связь по составу смеси: генерирует напряжение в зависимости от наличия кислорода в ОГ; используется для замкнутого контура регулирования топливоподачи. Имеет встроенный подогреватель.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>В приёмной трубе системы выпуска до нейтрализатора (рис. 1.1-11, 1.1-12); момент затяжки 25–45 Н·м.</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40 (Евро-2/3/4), Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Аналоговый: 50…900 мВ; ЭБУ подаёт опорное напряжение 450 мВ; при непрогретом датчике сигнал 300…600 мВ; после прогрева (не ниже 300 °C) переключение между 50…200 мВ (бедная смесь) и 700…900 мВ (богатая).</dd>
+      <dt>Значения</dt><dd>[&quot;Параметр USVK: зажигание включено 0,45 В; ХХ 0,05–0,9 В; 3000 мин⁻¹ 0,08–0,7 В (табл. 2.4-01).&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 10–11, 39</li><li><a href="https://drivermanuals.ru/lib/niva-shevrole-sistema-upravlenia-dvigatelem-evro2.html" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-2 (контроллер М7.9.7 2123-1411020-90). Руководство по диагностике и ремонту. — 2006. — 183 с.</a>, разд. 1.1 (УДК)</li></ul></div>
+  </article><article class="sensor-card" id="ddk" data-filter-item data-type="sensor" data-search="диагностический датчик кислорода (ддк, после нейтрализатора) контроль эффективности каталитического нейтрализатора: сравнение сигнала после нейтрализатора с сигналом удк; используется также для дополнительной коррекции топливоподачи. в системе выпуска после нейтрализатора (рис. 1.1-13); требования по обслуживанию/замене — как у удк.   m7.9.7 2123-1411020-30/-40 (евро-3/евро-4); в руководстве 2006 г. (евро-2) ддк не описан — предположительно отсутствует (needs-confirmation)">
+    <div class="sensor-card__head"><h3>Диагностический датчик кислорода (ДДК, после нейтрализатора)</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">датчик</span></div>
+    <p>Контроль эффективности каталитического нейтрализатора: сравнение сигнала после нейтрализатора с сигналом УДК; используется также для дополнительной коррекции топливоподачи.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>В системе выпуска после нейтрализатора (рис. 1.1-13); требования по обслуживанию/замене — как у УДК.</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-30/-40 (Евро-3/Евро-4); в руководстве 2006 г. (Евро-2) ДДК не описан — предположительно отсутствует (needs-confirmation)</dd>
+      <dt>Сигнал</dt><dd>Аналоговый; у прогретого датчика при исправном нейтрализаторе и обратной связи напряжение 590…750 мВ; параметр USHK — 0,6–0,75 В на ХХ/3000 мин⁻¹.</dd>
+      <dt>Значения</dt><dd>[&quot;Напряжение непрогретого ДДК около 450 мВ (опорное).&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 11, 39</li></ul></div>
+  </article><article class="sensor-card" id="dsa" data-filter-item data-type="sensor" data-search="датчик скорости автомобиля (дса) импульсный датчик скорости (эффект холла); эбу использует сигнал для управления топливоподачей, хх и диагностикой. на выходном валу раздаточной коробки (между приводом спидометра и наконечником гибкого вала); момент затяжки 1,8–4,2 н·м.   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Датчик скорости автомобиля (ДСА)</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">датчик</span></div>
+    <p>Импульсный датчик скорости (эффект Холла); ЭБУ использует сигнал для управления топливоподачей, ХХ и диагностикой.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>На выходном валу раздаточной коробки (между приводом спидометра и наконечником гибкого вала); момент затяжки 1,8–4,2 Н·м.</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Прямоугольные импульсы; 6 импульсов на метр движения автомобиля.</dd>
+      <dt>Значения</dt><dd>[&quot;Параметр VFZG (скорость) с погрешностью ±2 %.&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 11–12, 34</li><li><a href="https://drivermanuals.ru/lib/niva-shevrole-sistema-upravlenia-dvigatelem-evro2.html" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-2 (контроллер М7.9.7 2123-1411020-90). Руководство по диагностике и ремонту. — 2006. — 183 с.</a>, разд. 1.1 (ДСА)</li></ul></div>
+  </article><article class="sensor-card" id="dpkv" data-filter-item data-type="sensor" data-search="датчик положения коленчатого вала (дпкв) индуктивный датчик синхронизации: определяет положение и частоту вращения коленчатого вала; по нему эбу рассчитывает фазу и длительность впрыска/зажигания. на крышке привода грм напротив задающего диска (60 зубьев, 2 пропущены) на шкиве коленчатого вала; зазор 0,7…1,1 мм; момент затяжки 7,8–12,6 н·м.   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Датчик положения коленчатого вала (ДПКВ)</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">датчик</span></div>
+    <p>Индуктивный датчик синхронизации: определяет положение и частоту вращения коленчатого вала; по нему ЭБУ рассчитывает фазу и длительность впрыска/зажигания.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>На крышке привода ГРМ напротив задающего диска (60 зубьев, 2 пропущены) на шкиве коленчатого вала; зазор 0,7…1,1 мм; момент затяжки 7,8–12,6 Н·м.</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Переменное напряжение, близкое к синусоиде; частота и амплитуда пропорциональны частоте вращения. При включённом зажигании и отсутствии вращения на входе около 2,5 В (при исправной цепи).</dd>
+      <dt>Значения</dt><dd>[&quot;Провода экранированы, экран соединён с массой.&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 12, 40</li><li><a href="https://drivermanuals.ru/lib/niva-shevrole-sistema-upravlenia-dvigatelem-evro2.html" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-2 (контроллер М7.9.7 2123-1411020-90). Руководство по диагностике и ремонту. — 2006. — 183 с.</a>, разд. 1.1 (ДПКВ)</li></ul></div>
+  </article><article class="sensor-card" id="df" data-filter-item data-type="sensor" data-search="датчик фаз (дф) датчик холла: определяет положение распределительного вала (конец такта сжатия 1-го цилиндра) для последовательного (фазированного) впрыска. на приливе головки цилиндров (рис. 1.1-18, 1.1-19); болт крепления — момент 3,8–8,2 н·м.   m7.9.7 2123-1411020-30/-40 (евро-3/евро-4, последовательный впрыск); в руководстве 2006 г. (евро-2) дф не описан — предположительно отсутствует (needs-confirmation)">
+    <div class="sensor-card__head"><h3>Датчик фаз (ДФ)</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">датчик</span></div>
+    <p>Датчик Холла: определяет положение распределительного вала (конец такта сжатия 1-го цилиндра) для последовательного (фазированного) впрыска.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>На приливе головки цилиндров (рис. 1.1-18, 1.1-19); болт крепления — момент 3,8–8,2 Н·м.</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-30/-40 (Евро-3/Евро-4, последовательный впрыск); в руководстве 2006 г. (Евро-2) ДФ не описан — предположительно отсутствует (needs-confirmation)</dd>
+      <dt>Сигнал</dt><dd>Импульс уровня «земли» (около 0 В) при прохождении штифта на звездочке распредвала напротив торца датчика.</dd>
+      <dt>Значения</dt><dd>[]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 12–13</li></ul></div>
+  </article><article class="sensor-card" id="dac" data-filter-item data-type="sensor" data-search="датчик давления системы кондиционирования измеряет давление хладагента; эбу использует сигнал для разрешения включения компрессора и защиты системы (только на автомобилях с кондиционером). в системе кондиционирования (точное место в руководстве не описано).   m7.9.7 2123-1411020-30/-40 с кондиционером (евро-3/евро-4); коды p0532/p0533">
+    <div class="sensor-card__head"><h3>Датчик давления системы кондиционирования</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">датчик</span></div>
+    <p>Измеряет давление хладагента; ЭБУ использует сигнал для разрешения включения компрессора и защиты системы (только на автомобилях с кондиционером).</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>В системе кондиционирования (точное место в руководстве не описано).</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-30/-40 с кондиционером (Евро-3/Евро-4); коды P0532/P0533</dd>
+      <dt>Сигнал</dt><dd>Аналоговый, 0…5 В.</dd>
+      <dt>Значения</dt><dd>[&quot;По табл. 2.4-01: PACH_W &gt; 400 кПа при выключенном кондиционере, 1400–1600 кПа при включённом; UDSAC_W &gt; 0,6 В и 2,0–2,3 В соответственно.&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 39, 172–175</li></ul></div>
+  </article><article class="sensor-card" id="rxx" data-filter-item data-type="actuator" data-search="регулятор холостого хода (рхх) шаговый электродвигатель, изменяет проходное сечение обводного канала дроссельного патрубка; эбу поддерживает заданные обороты хх и повышает их при нагрузке. на дроссельном патрубке (в сборе с дпдз); снятие/установка без снятия патрубка.   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Регулятор холостого хода (РХХ)</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">исполнительный механизм</span></div>
+    <p>Шаговый электродвигатель, изменяет проходное сечение обводного канала дроссельного патрубка; ЭБУ поддерживает заданные обороты ХХ и повышает их при нагрузке.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>На дроссельном патрубке (в сборе с ДПДЗ); снятие/установка без снятия патрубка.</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Управление от ЭБУ (4 вывода, клеммы A–D); положение отображается в шагах 0–255 от полностью закрытого положения.</dd>
+      <dt>Значения</dt><dd>[&quot;Положение на ХХ: 25–55 шагов (табл. 2.4-01) или 30–60 шагов (текст с. 35 того же руководства) — см. conflicts&quot;,&quot;На 3000 мин⁻¹: 60–70 шагов&quot;,&quot;Очистка — жидкостью для карбюраторов без метилэтилкетона; запрещено тянуть/давить на клапан и погружать РХХ в растворитель.&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 25, 35, 39, 168–171</li><li><a href="https://drivermanuals.ru/lib/niva-shevrole-sistema-upravlenia-dvigatelem-evro2.html" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-2 (контроллер М7.9.7 2123-1411020-90). Руководство по диагностике и ремонту. — 2006. — 183 с.</a>, разд. 1.1 (РХХ), 2.4</li></ul></div>
+  </article><article class="sensor-card" id="injectors" data-filter-item data-type="actuator" data-search="топливные форсунки (4 шт.) электромагнитные форсунки распределённого впрыска: открываются импульсом эбу, дозируют топливо во впускной канал перед впускным клапаном. в топливной рампе на впускной трубе (по одной на цилиндр).   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Топливные форсунки (4 шт.)</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">исполнительный механизм</span></div>
+    <p>Электромагнитные форсунки распределённого впрыска: открываются импульсом ЭБУ, дозируют топливо во впускной канал перед впускным клапаном.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>В топливной рампе на впускной трубе (по одной на цилиндр).</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Импульс управления: активный низкий уровень ≤ 1,5 В, питание обмотки от главного реле (клемма «87»).</dd>
+      <dt>Значения</dt><dd>[&quot;Сопротивление форсунки: 11–15 Ом (проверка по карте P0201/P0261/P0262)&quot;,&quot;Давление топлива в рампе: 364–400 кПа&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 15–19, 40, 120–125</li></ul></div>
+  </article><article class="sensor-card" id="ignition-coil" data-filter-item data-type="actuator" data-search="катушка зажигания (4-выводный модуль, 2 катушки) система зажигания «холостой искры»: две катушки на пары цилиндров 1–4 и 2–3; эбу коммутирует первичные обмотки на массу. не требует обслуживания и регулировок (кроме свечей). на кронштейне на двигателе; болты крепления — момент 9,6–15,4 н·м.   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Катушка зажигания (4-выводный модуль, 2 катушки)</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">исполнительный механизм</span></div>
+    <p>Система зажигания «холостой искры»: две катушки на пары цилиндров 1–4 и 2–3; ЭБУ коммутирует первичные обмотки на массу. Не требует обслуживания и регулировок (кроме свечей).</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>На кронштейне на двигателе; болты крепления — момент 9,6–15,4 Н·м.</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Управление: импульсный сигнал, активный низкий уровень ≤ 2,5 В; питание первичных обмоток от клеммы «15» выключателя зажигания.</dd>
+      <dt>Значения</dt><dd>[&quot;При неисправности любого элемента 4-выводной катушки заменяется весь узел в сборе.&quot;,&quot;Проверка искры — на разряднике, вторичное напряжение &gt; 22 000 В.&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 20–21, 40, 126–127</li></ul></div>
+  </article><article class="sensor-card" id="fuel-pump-module" data-filter-item data-type="actuator" data-search="модуль электробензонасоса (насос, регулятор давления, фильтры, датчик уровня) турбинный электробензонасос подаёт топливо из бака через магистральный фильтр к рампе; встроенный регулятор давления поддерживает 364–400 кпа; в модуль входят сетчатый фильтр, фильтр грубой очистки и датчик уровня топлива. в топливном баке; гайки крепления модуля — момент 3,75–4,63 н·м.   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Модуль электробензонасоса (насос, регулятор давления, фильтры, датчик уровня)</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">исполнительный механизм</span></div>
+    <p>Турбинный электробензонасос подаёт топливо из бака через магистральный фильтр к рампе; встроенный регулятор давления поддерживает 364–400 кПа; в модуль входят сетчатый фильтр, фильтр грубой очистки и датчик уровня топлива.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>В топливном баке; гайки крепления модуля — момент 3,75–4,63 Н·м.</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Включается ЭБУ через реле бензонасоса: при включении зажигания реле включается на 2 с для создания давления; после 3 включений зажигания без прокрутки следующее включение — только с началом прокрутки.</dd>
+      <dt>Значения</dt><dd>[&quot;Давление в рампе: 364–400 кПа (около 3,8 бар)&quot;,&quot;Испытание форсунок по карте C3: начальное давление 360 кПа (по таблице проверки)&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 15–17, 19, 229</li><li><a href="https://drivermanuals.ru/lib/niva-shevrole-sistema-upravlenia-dvigatelem-evro2.html" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-2 (контроллер М7.9.7 2123-1411020-90). Руководство по диагностике и ремонту. — 2006. — 183 с.</a>, разд. 1.3</li></ul></div>
+  </article><article class="sensor-card" id="fuel-filter" data-filter-item data-type="actuator" data-search="топливный фильтр тонкой очистки фильтрация топлива в подающей магистрали между электробензонасосом и рампой; стрелка на корпусе — по направлению подачи. под днищем кузова около топливного бака.   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Топливный фильтр тонкой очистки</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">исполнительный механизм</span></div>
+    <p>Фильтрация топлива в подающей магистрали между электробензонасосом и рампой; стрелка на корпусе — по направлению подачи.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>Под днищем кузова около топливного бака.</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      
+      <dt>Значения</dt><dd>[]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 17</li></ul></div>
+  </article><article class="sensor-card" id="evap-valve" data-filter-item data-type="actuator" data-search="клапан продувки адсорбера (кпа) электромагнитный клапан системы улавливания паров бензина: по команде эбу подаёт пары из адсорбера во впуск. на кронштейне в моторном отсеке (рис. 1.8-03); снятие — отсоединить колодку и шланги, отжать фиксатор кронштейна.   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Клапан продувки адсорбера (КПА)</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">исполнительный механизм</span></div>
+    <p>Электромагнитный клапан системы улавливания паров бензина: по команде ЭБУ подаёт пары из адсорбера во впуск.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>На кронштейне в моторном отсеке (рис. 1.8-03); снятие — отсоединить колодку и шланги, отжать фиксатор кронштейна.</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Дискретный выход ЭБУ (низкий активный уровень); коды P0444/P0458/P0459.</dd>
+      <dt>Значения</dt><dd>[&quot;Параметр TATEOUT — коэффициент заполнения сигнала продувки, %.&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 26, 35, 154–159</li></ul></div>
+  </article><article class="sensor-card" id="canister" data-filter-item data-type="actuator" data-search="адсорбер системы улавливания паров бензина накопитель паров топлива с активированным углём; продувается во впуск через кпа по команде эбу. моторный отсек (рис. 1.8-02); крепление хомутом.   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Адсорбер системы улавливания паров бензина</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">исполнительный механизм</span></div>
+    <p>Накопитель паров топлива с активированным углём; продувается во впуск через КПА по команде ЭБУ.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>Моторный отсек (рис. 1.8-02); крепление хомутом.</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      
+      <dt>Значения</dt><dd>[&quot;Неисправности: неисправность КПА, повреждение/переполнение адсорбера, повреждение/пережатие шлангов.&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 26</li></ul></div>
+  </article><article class="sensor-card" id="fan-right" data-filter-item data-type="actuator" data-search="правый электровентилятор системы охлаждения (с дополнительным реле) включается эбу через дополнительное реле при достижении ож 99 °c; выключается ниже 94 °c или при остановке двигателя. включается независимо от температуры при включённом компрессоре кондиционера. за радиатором системы охлаждения (правый).   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Правый электровентилятор системы охлаждения (с дополнительным реле)</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">исполнительный механизм</span></div>
+    <p>Включается ЭБУ через дополнительное реле при достижении ОЖ 99 °C; выключается ниже 94 °C или при остановке двигателя. Включается независимо от температуры при включённом компрессоре кондиционера.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>За радиатором системы охлаждения (правый).</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Дискретный выход ЭБУ на реле; коды P0480, P0691/P0692.</dd>
+      <dt>Значения</dt><dd>[&quot;Порог включения 99 °C, выключения 94 °C&quot;,&quot;При активных кодах ДТОЖ вентиляторы работают до очистки кодов или остановки двигателя&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 22–23, 29, 160–161, 202–205</li></ul></div>
+  </article><article class="sensor-card" id="fan-left" data-filter-item data-type="actuator" data-search="левый электровентилятор системы охлаждения оба вентилятора включаются, если температура ож превышает 101 °c; выключаются ниже 95 °c или при остановке двигателя. за радиатором системы охлаждения (левый).   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Левый электровентилятор системы охлаждения</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">исполнительный механизм</span></div>
+    <p>Оба вентилятора включаются, если температура ОЖ превышает 101 °C; выключаются ниже 95 °C или при остановке двигателя.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>За радиатором системы охлаждения (левый).</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Дискретный выход ЭБУ на реле; коды P0481, P0693/P0694.</dd>
+      <dt>Значения</dt><dd>[&quot;Порог включения обоих вентиляторов 101 °C, выключения 95 °C&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 22–23, 160–161, 206–207</li></ul></div>
+  </article><article class="sensor-card" id="main-relay" data-filter-item data-type="actuator" data-search="главное реле эсуд подаёт питание на элементы эсуд (кроме электробензонасоса, катушки зажигания, электровентиляторов, блока/индикатора апс); включается эбу при включении зажигания, выключается с задержкой около 10 с после выключения. в блоке реле и предохранителей эсуд у контроллера (разд. 2.5 руководства; расположение блока уточняется по году выпуска).   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Главное реле ЭСУД</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">исполнительный механизм</span></div>
+    <p>Подаёт питание на элементы ЭСУД (кроме электробензонасоса, катушки зажигания, электровентиляторов, блока/индикатора АПС); включается ЭБУ при включении зажигания, выключается с задержкой около 10 с после выключения.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>В блоке реле и предохранителей ЭСУД у контроллера (разд. 2.5 руководства; расположение блока уточняется по году выпуска).</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Выход управления ЭБУ: дискретный, активный низкий уровень ≤ 1,5 В; задержка выключения около 10 с.</dd>
+      <dt>Значения</dt><dd>[]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 6, 40</li><li><a href="https://drivermanuals.ru/lib/niva-shevrole-sistema-upravlenia-dvigatelem-evro2.html" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-2 (контроллер М7.9.7 2123-1411020-90). Руководство по диагностике и ремонту. — 2006. — 183 с.</a>, разд. 1.1</li></ul></div>
+  </article><article class="sensor-card" id="fuel-pump-relay" data-filter-item data-type="actuator" data-search="реле электробензонасоса коммутирует питание электробензонасоса по команде эбу; цепь управления диагностируется (p0627–p0629). в блоке реле и предохранителей эсуд у контроллера (разд. 2.5 руководства).   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Реле электробензонасоса</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">исполнительный механизм</span></div>
+    <p>Коммутирует питание электробензонасоса по команде ЭБУ; цепь управления диагностируется (P0627–P0629).</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>В блоке реле и предохранителей ЭСУД у контроллера (разд. 2.5 руководства).</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Выход управления ЭБУ: импульсный/дискретный, активный низкий уровень; при неисправности MIL не загорается.</dd>
+      <dt>Значения</dt><dd>[&quot;Контакт «11» колодки диагностики — цепь включения электробензонасоса (+12 В)&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 16, 19, 190–195</li></ul></div>
+  </article><article class="sensor-card" id="starter-relay" data-filter-item data-type="actuator" data-search="дополнительное реле стартера коммутирует цепь стартера по команде эбу; диагностируется по кодам p0615–p0617. в блоке реле и предохранителей эсуд у контроллера (разд. 2.5 руководства).   m7.9.7 2123-1411020-90/-30/-40, chevrolet niva 1.7 8v">
+    <div class="sensor-card__head"><h3>Дополнительное реле стартера</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">исполнительный механизм</span></div>
+    <p>Коммутирует цепь стартера по команде ЭБУ; диагностируется по кодам P0615–P0617.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>В блоке реле и предохранителей ЭСУД у контроллера (разд. 2.5 руководства).</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40, Chevrolet Niva 1.7 8V</dd>
+      <dt>Сигнал</dt><dd>Выход управления ЭБУ, дискретный (низкий активный уровень).</dd>
+      <dt>Значения</dt><dd>[]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 40, 184–189</li></ul></div>
+  </article><article class="sensor-card" id="ac-relay" data-filter-item data-type="actuator" data-search="реле муфты компрессора кондиционера включает электромагнитную муфту компрессора кондиционера по команде эбу (при наличии кондиционера); диагностируется по кодам p0645–p0647. в блоке реле и предохранителей эсуд у контроллера; отдельные предохранитель 10 а и реле компрессора — на левой стойке поперечины панели приборов.   m7.9.7 2123-1411020-90/-30/-40 с кондиционером">
+    <div class="sensor-card__head"><h3>Реле муфты компрессора кондиционера</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">исполнительный механизм</span></div>
+    <p>Включает электромагнитную муфту компрессора кондиционера по команде ЭБУ (при наличии кондиционера); диагностируется по кодам P0645–P0647.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>В блоке реле и предохранителей ЭСУД у контроллера; отдельные предохранитель 10 А и реле компрессора — на левой стойке поперечины панели приборов.</dd>
+      <dt>Применимость</dt><dd>M7.9.7 2123-1411020-90/-30/-40 с кондиционером</dd>
+      <dt>Сигнал</dt><dd>Выход управления ЭБУ, дискретный (низкий активный уровень).</dd>
+      <dt>Значения</dt><dd>[]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 28, 196–201</li></ul></div>
+  </article><article class="sensor-card" id="mil" data-filter-item data-type="actuator" data-search="сигнализатор неисправностей («check engine») в комбинации приборов информирует водителя о неисправности эсуд; при включении зажигания загорается (проверка лампы), после запуска гаснет при отсутствии неисправностей. мигание — признак неисправности, способной повредить элементы эсуд. комбинация приборов.   chevrolet niva 1.7 8v с эсуд m7.9.7">
+    <div class="sensor-card__head"><h3>Сигнализатор неисправностей («CHECK ENGINE») в комбинации приборов</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">исполнительный механизм</span></div>
+    <p>Информирует водителя о неисправности ЭСУД; при включении зажигания загорается (проверка лампы), после запуска гаснет при отсутствии неисправностей. Мигание — признак неисправности, способной повредить элементы ЭСУД.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>Комбинация приборов.</dd>
+      <dt>Применимость</dt><dd>Chevrolet Niva 1.7 8V с ЭСУД M7.9.7</dd>
+      <dt>Сигнал</dt><dd>Управляется ЭБУ по контакту «31» (активный низкий уровень ≤ 2 В; при отсутствии неисправностей — напряжение бортсети).</dd>
+      <dt>Значения</dt><dd>[&quot;Задержка включения FLC, задержка выключения HLC, хранение кода DLC = 40 циклов прогрева.&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 31, 40–41</li><li><a href="https://drivermanuals.ru/lib/niva-shevrole-sistema-upravlenia-dvigatelem-evro2.html" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-2 (контроллер М7.9.7 2123-1411020-90). Руководство по диагностике и ремонту. — 2006. — 183 с.</a>, разд. 2.3</li></ul></div>
+  </article><article class="sensor-card" id="aps" data-filter-item data-type="ecu" data-search="блок управления автомобильной противоугонной системой (апс, иммобилизатор) обмен с эбу по диагностической линии (w-линия), разрешение/блокировка запуска двигателя; встроенное реле подключает/отключает колодку диагностики от контроллера. в салоне (рис. 1.2-02 руководства); подключается к контроллеру через диагностическую линию (контакт «71» контроллера — контакт «18» блока апс).   chevrolet niva 1.7 8v с эсуд m7.9.7 (опция/комплектации с иммобилизатором)">
+    <div class="sensor-card__head"><h3>Блок управления автомобильной противоугонной системой (АПС, иммобилизатор)</h3><span class="status-badge status-badge--green" title="Подтверждено заводской документацией">Заводская документация</span></div>
+    <div class="sensor-card__meta"><span class="badge">ЭБУ</span></div>
+    <p>Обмен с ЭБУ по диагностической линии (W-линия), разрешение/блокировка запуска двигателя; встроенное реле подключает/отключает колодку диагностики от контроллера.</p>
+    <dl class="sensor-card__dl">
+      <dt>Расположение</dt><dd>В салоне (рис. 1.2-02 руководства); подключается к контроллеру через диагностическую линию (контакт «71» контроллера — контакт «18» блока АПС).</dd>
+      <dt>Применимость</dt><dd>Chevrolet Niva 1.7 8V с ЭСУД M7.9.7 (опция/комплектации с иммобилизатором)</dd>
+      <dt>Сигнал</dt><dd>Последовательный обмен по W-линии; катушка связи в выключателе зажигания — сопротивление 5,7–7,7 Ом.</dd>
+      <dt>Значения</dt><dd>[&quot;Диагностика АПС — по числу звуковых сигналов зуммера (1–4 группы) и миганию сигнализатора; процедура обучения ключей — разд. 1.2 руководства.&quot;]</dd>
+      
+    </dl>
+    <div class="doc-source"><ul class="source-list"><li><a href="https://ivobr.ru/prof/kinpolytech/wp-content/uploads/sites/36/2021/03/uchebnik_sistema_upravleniya_dvigatelem_avtomobilej_shevrole_niva.pdf" target="_blank" rel="noopener noreferrer">Система управления двигателем автомобилей Шевроле-Нива … ЕВРО-3, ЕВРО-4 (контроллер М7.9.7). Руководство по диагностике и ремонту. — ИТЦ АвтоВАЗтехобслуживание по заказу GM-АВТОВАЗ, 2009. — 237 с.</a>, с. 13–14, 30</li></ul></div>
+  </article></div>
+  <div class="empty" data-filter-empty hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-search"></use></svg><h3>Ничего не найдено</h3><p>Измените запрос.</p></div>
+</main>
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__brand">
+      <strong>Chevrolet Niva 2002–2020</strong>
+      <span>Техническая энциклопедия: устройство, ремонт, доработки</span>
+    </div>
+    <nav class="footer__nav" aria-label="Навигация в подвале">
+      <a href="systems.html">Системы</a>
+      <a href="schemes.html">Схемы</a>
+      <a href="fuses.html">Предохранители</a>
+      <a href="procedures.html">Инструкции</a>
+      <a href="torques.html">Моменты затяжки</a>
+      <a href="photos.html">Фотографии</a>
+      <a href="docs.html">Документация</a>
+      <a href="faults.html">Неисправности</a>
+      <a href="sources.html">Источники</a>
+      <a href="about.html">О проекте</a>
+    </nav>
+  </div>
+  <div class="footer__bottom">
+    <p class="footer__note">Сайт является справочным учебным проектом. Каталожные номера, моменты затяжки и последовательности работ приведены для ориентира и могут отличаться в зависимости от комплектации, года выпуска и модификации. Перед ремонтом сверяйтесь с официальной документацией GM-AVTOVAZ/Chevrolet и проверяйте детали по VIN. Оригинальные схемы и фотографии приведены с указанием источников и лицензий; интерактивные SVG-схемы — учебные реконструкции проекта, а не заводские документы.</p>
+    <span class="footer__version">Версия 1.0.0 · 2026-12-02</span>
+  </div>
+</footer>
+</div>
+</div>
+<div class="nav-backdrop" data-nav-close hidden></div>
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-label="Просмотр фотографии">
+  <div class="lightbox__head">
+    <strong data-lightbox-title></strong>
+    <span data-lightbox-credit></span>
+    <button class="icon-btn lightbox__close" type="button" data-lightbox-close aria-label="Закрыть"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
+  </div>
+  <div class="lightbox__body">
+    <button class="icon-btn lightbox__nav lightbox__nav--prev" type="button" data-lightbox-prev aria-label="Предыдущее фото"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-chevronLeft"></use></svg></button>
+    <img data-lightbox-img alt="">
+    <button class="icon-btn lightbox__nav lightbox__nav--next" type="button" data-lightbox-next aria-label="Следующее фото"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-chevronRight"></use></svg></button>
+  </div>
+  <div class="lightbox__foot">Esc — закрыть · стрелки ← → — перелистывание · фото свободных источников с указанием автора и лицензии</div>
+</div>
+<div class="ai-panel" id="ai-panel" hidden role="dialog" aria-modal="false" aria-labelledby="ai-title">
+  <div class="ai-panel__head">
+    <div class="ai-panel__title">
+      <span class="ai-panel__mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg></span>
+      <div>
+        <strong id="ai-title">AI-помощник NIVA WIKI</strong>
+        <span class="ai-panel__mode" data-ai-mode>локальный режим · ответы по базе</span>
+      </div>
+    </div>
+    <div class="ai-panel__actions">
+      <button class="icon-btn" type="button" data-ai-new title="Новый диалог" aria-label="Новый диалог"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-plus"></use></svg></button>
+      <button class="icon-btn" type="button" data-ai-close title="Закрыть" aria-label="Закрыть"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
+    </div>
+  </div>
+  <div class="ai-context" data-ai-context hidden></div>
+  <div class="ai-messages" data-ai-messages></div>
+  <div class="ai-typing" data-ai-typing hidden><span></span><span></span><span></span></div>
+  <form class="ai-form" data-ai-form>
+    <textarea class="ai-form__input" data-ai-input rows="2" placeholder="Спросите: где находится лампа ближнего света, какой предохранитель за него отвечает, не запускается двигатель…" aria-label="Вопрос AI-помощнику"></textarea>
+    <button class="ai-form__send" type="submit" aria-label="Отправить"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-arrowRight"></use></svg></button>
+  </form>
+  <div class="ai-panel__foot">
+    <span>Ответы формируются только по материалам энциклопедии. Если данных нет — помощник так и скажет.</span>
+  </div>
+</div>
+<script src="assets/js/vehicles-data.js" defer></script>
+<script src="assets/js/vehicles.js" defer></script>
+<script src="assets/js/search-index.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/ai-assistant.js" defer></script>
+
+</body>
+</html>

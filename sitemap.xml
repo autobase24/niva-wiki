@@ -168,11 +168,24 @@
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/docs/manual.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/docs/torque.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/docs/wiring.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://mifkola98-wq.github.io/niva-wiki/dtc.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/faults.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/fuses.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/index.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/photos.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://mifkola98-wq.github.io/niva-wiki/pinouts.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://mifkola98-wq.github.io/niva-wiki/pinouts/abs-hydraulic-unit.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://mifkola98-wq.github.io/niva-wiki/pinouts/aps6.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://mifkola98-wq.github.io/niva-wiki/pinouts/cluster-2123-3801010-10-x1.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://mifkola98-wq.github.io/niva-wiki/pinouts/cluster-2123-3801010-10-x2.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://mifkola98-wq.github.io/niva-wiki/pinouts/cluster-2123-3801010-x1.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://mifkola98-wq.github.io/niva-wiki/pinouts/cluster-2123-3801010-x2.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://mifkola98-wq.github.io/niva-wiki/pinouts/diag-obd2.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://mifkola98-wq.github.io/niva-wiki/pinouts/ecu-m797-euro2.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://mifkola98-wq.github.io/niva-wiki/pinouts/ecu-m797-euro34.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://mifkola98-wq.github.io/niva-wiki/pinouts/electropaket-norma.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/procedures.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://mifkola98-wq.github.io/niva-wiki/scheme-legends.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/schemes.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/schemes/s-circuit-antiblokirovochnaya-sistema-tormozov.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/schemes/s-circuit-avarijnaya-signalizatsiya-i-ukazateli-povorota.html</loc><lastmod>2026-12-02</lastmod></url>
@@ -341,6 +354,7 @@
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/schemes/s-tailgate-harness.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/search.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/sections.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://mifkola98-wq.github.io/niva-wiki/sensors.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/sources.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/systems.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://mifkola98-wq.github.io/niva-wiki/systems/axles.html</loc><lastmod>2026-12-02</lastmod></url>
