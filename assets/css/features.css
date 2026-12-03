@@ -688,3 +688,26 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .data-table--compact th, .data-table--compact td { padding: 5px 8px; font-size: 11.5px; }
 .data-table--compact { font-size: 11.5px; }
 .dtc-page .data-table, .pinout-page .data-table { font-size: 12px; }
+
+/* ---------- неисправности: каталог и статьи ---------- */
+.fault-catalog { display: flex; flex-direction: column; gap: 9px; }
+.fault-card { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 12px 14px; }
+.fault-card__catalog { display: flex; align-items: center; gap: 10px; }
+.fault-card__catalog .result-item__icon { flex: 0 0 auto; }
+.fault-card__title { flex: 1 1 auto; min-width: 0; }
+.fault-card__title h3 { margin: 0 0 3px; font-size: 13.5px; }
+.fault-card__title h3 a { color: var(--text); text-decoration: none; }
+.fault-card__title p { margin: 0; font-size: 11.5px; line-height: 1.45; color: var(--text-2); }
+.fault-card__tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
+.fault-card__tags .badge { font-size: 10px; padding: 2px 6px; }
+.fault-page .fault-two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.fault-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.fault-steps > li { display: flex; gap: 9px; align-items: flex-start; font-size: 12.5px; line-height: 1.55; color: var(--text-2); }
+.fault-step-num { flex: 0 0 auto; width: 21px; height: 21px; border-radius: 50%; background: var(--surface-2); border: 1px solid var(--line); display: inline-flex; align-items: center; justify-content: center; font-size: 11px; color: var(--gold); }
+.fault-page .check-list li { margin-bottom: 6px; }
+.fault-page .section { margin-top: 20px; }
+.fault-page .photo-figure { margin: 14px 0 0; }
+@media (max-width: 720px) {
+  .fault-card__catalog { flex-wrap: wrap; }
+  .fault-card__catalog .btn { width: 100%; justify-content: center; }
+}

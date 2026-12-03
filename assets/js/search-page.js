@@ -16,6 +16,7 @@
   var allResults = [];
 
   var groups = [
+    { type: 'fault', label: 'Неисправности', icon: 'warning' },
     { type: 'vehicle', label: 'Автомобили и конфигурации', icon: 'car' },
     { type: 'dtc', label: 'Коды неисправностей', icon: 'warning' },
     { type: 'pinout', label: 'Распиновки', icon: 'plug' },

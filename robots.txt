@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /admin.html
+Disallow: /search.html
+Disallow: /404.html
 
 Sitemap: https://mifkola98-wq.github.io/niva-wiki/sitemap.xml

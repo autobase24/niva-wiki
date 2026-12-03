@@ -128,17 +128,17 @@
       return {
         system: 'grid', unit: 'layers', component: 'boltFastener', diagram: 'schematic',
         procedure: 'wrench', document: 'file', page: 'info', vehicle: 'car', section: 'grid',
-        dtc: 'warning', pinout: 'plug', sensor: 'sensor', legend: 'book'
+        dtc: 'warning', pinout: 'plug', sensor: 'sensor', legend: 'book', fault: 'warning'
       }[type] || 'search';
     }
     function typeLabel(type) {
       return {
         system: 'Система', unit: 'Узел', component: 'Деталь', diagram: 'Схема',
         procedure: 'Работа', document: 'Документ', page: 'Страница', vehicle: 'Автомобиль', section: 'Раздел',
-        dtc: 'Код DTC', pinout: 'Распиновка', sensor: 'Датчик/ЭБУ', legend: 'Легенда'
+        dtc: 'Код DTC', pinout: 'Распиновка', sensor: 'Датчик/ЭБУ', legend: 'Легенда', fault: 'Неисправность'
       }[type] || '';
     }
-    var groupOrder = ['vehicle', 'dtc', 'pinout', 'sensor', 'legend', 'system', 'unit', 'component', 'diagram', 'procedure', 'document', 'page', 'section'];
+    var groupOrder = ['fault', 'vehicle', 'dtc', 'pinout', 'sensor', 'legend', 'system', 'unit', 'component', 'diagram', 'procedure', 'document', 'page', 'section'];
 
     function render(query) {
       if (!query || query.trim().length < 2) { closePanel(); return; }
