@@ -76,6 +76,12 @@
     'масл': 'масло смазка',
     'антифриз': 'антифриз охлаждение',
     'расход': 'расход топливо',
+    'бардач': 'вещевой ящик',
+    'бордач': 'вещевой ящик',
+    'перчаточ': 'вещевой ящик',
+    'вещев': 'вещевой ящик',
+    'лампочк': 'лампа освещение',
+    'подсветк': 'подсветка освещение',
     'комплектац': 'комплектация оснащение',
     'оснащен': 'оснащение комплектация',
     'характеристик': 'характеристики',
@@ -86,7 +92,7 @@
   var INTENTS = [
     { id: 'dtc', re: /(P\d{4}|код ошибки|коды ошибок|dtc|ошибк[аи] ЭСУД)/i, kinds: { dtc: 4 } },
     { id: 'pinout', re: /(распинов|пин\b|контакт|вывод|разъ[её]м|разъем|жгут)/i, kinds: { pinout: 4, connector: 2 } },
-    { id: 'fuse', re: /(предохран|реле|монтажн|блок предохранит)/i, kinds: { fuse: 4, scheme: 1 } },
+    { id: 'fuse', re: /(предохран|реле|монтажн|лампоч|подсветк|вещев|бардач|бордач|перчаточ)/i, kinds: { fuse: 4, scheme: 1 } },
     { id: 'scheme', re: /(схем|электросхем|проводк|жгут|электрическ)/i, kinds: { scheme: 2.5, connector: 1.5, diagram: 2 } },
     { id: 'fault', re: /(не запуск|не работ|не включ|троит|глохн|перегрев|ошибк|стук|шум|течь|теч|дым|зарядк|стартер|бензонасос|вентилятор|датчик|неисправ)/i, kinds: { fault: 3, procedure: 1 } },
     { id: 'torque', re: /(момент|затяж|н[·.]?м\b|нм)/i, kinds: { torque: 4 } },
@@ -375,8 +381,14 @@
     return html;
   }
 
-  function answerFault(matches) {
-    var faults = matches.filter(function (m) { return m.chunk.kind === 'fault'; }).slice(0, 2);
+  function answerFault(matches, query) {
+    var genericFaultWords = ['не', 'работает', 'работ', 'включается', 'запускается', 'лампочка', 'лампа', 'свет', 'подсветка', 'бардачок', 'вещевой', 'ящик'];
+    var qTokens = tokensOf(query || '').filter(function (t) { return genericFaultWords.indexOf(stem(t)) === -1 && genericFaultWords.indexOf(t) === -1; });
+    var faults = matches.filter(function (m) {
+      if (m.chunk.kind !== 'fault') return false;
+      var hay = normalize(m.chunk.title + ' ' + m.chunk.text);
+      return qTokens.some(function (t) { return hay.indexOf(stem(t)) !== -1 || hay.indexOf(t) !== -1; });
+    }).slice(0, 2);
     if (!faults.length) return null;
     var top = faults[0].chunk;
     var x = top.extra || {};
@@ -646,7 +658,7 @@
       if (intent.id === 'fuse') html = answerFuse(matches);
       if (!html && intent.id === 'dtc') html = answerDtc(matches);
       if (!html && intent.id === 'pinout') html = answerPinout(matches, query);
-      if (!html && intent.id === 'fault') html = answerFault(matches);
+      if (!html && intent.id === 'fault') html = answerFault(matches, query);
       if (!html && intent.id === 'scheme') html = answerScheme(matches, intent);
       if (!html && intent.id === 'config') html = answerConfig(matches);
       if (!html && intent.id === 'vehicle') html = answerVehicle(matches);
@@ -719,7 +731,10 @@
       if (!data || !data.answer) return null;
       var mode = $('[data-ai-mode]');
       if (mode) mode.textContent = data.mode === 'llm' ? 'AI-бэкенд · генеративный режим' : 'AI-бэкенд · ответ по базе';
-      if (!data.found) logGap(question, detectIntent(question), classifyMissing(detectIntent(question), question));
+      if (!data.found) {
+        logGap(question, detectIntent(question), classifyMissing(detectIntent(question), question));
+        return null; // локальный retrieval попробует найти ответ по базе
+      }
       return renderBackendAnswer(data);
     }).catch(function () {
       var mode = $('[data-ai-mode]');
