@@ -127,16 +127,16 @@
     function iconFor(type) {
       return {
         system: 'grid', unit: 'layers', component: 'boltFastener', diagram: 'schematic',
-        procedure: 'wrench', document: 'file', page: 'info'
+        procedure: 'wrench', document: 'file', page: 'info', vehicle: 'car', section: 'grid'
       }[type] || 'search';
     }
     function typeLabel(type) {
       return {
         system: 'Система', unit: 'Узел', component: 'Деталь', diagram: 'Схема',
-        procedure: 'Работа', document: 'Документ', page: 'Страница'
+        procedure: 'Работа', document: 'Документ', page: 'Страница', vehicle: 'Автомобиль', section: 'Раздел'
       }[type] || '';
     }
-    var groupOrder = ['system', 'unit', 'component', 'diagram', 'procedure', 'document', 'page'];
+    var groupOrder = ['vehicle', 'system', 'unit', 'component', 'diagram', 'procedure', 'document', 'page', 'section'];
 
     function render(query) {
       if (!query || query.trim().length < 2) { closePanel(); return; }
@@ -666,6 +666,21 @@
   }
 
   /* ------------------------------------------------------------------ */
+  /*  Подсветка блока при переходе по глубокой ссылке                   */
+  /* ------------------------------------------------------------------ */
+  function initAnchorHighlight() {
+    if (!location.hash || location.hash.length < 2) return;
+    var id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; }
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.classList.add('is-search-target');
+    var timer = setTimeout(function () { el.classList.remove('is-search-target'); }, 6000);
+    el.addEventListener('click', function () { clearTimeout(timer); }, { once: true });
+  }
+
+  /* ------------------------------------------------------------------ */
   document.addEventListener('DOMContentLoaded', function () {
     initTheme();
     initNav();
@@ -676,6 +691,7 @@
     initFuseDirectory();
     initViewers();
     initPdfViewers();
+    initAnchorHighlight();
   });
 
   window.NivaSearch = searchApi;

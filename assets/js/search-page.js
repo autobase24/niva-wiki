@@ -16,14 +16,28 @@
   var allResults = [];
 
   var groups = [
+    { type: 'vehicle', label: 'Автомобили и конфигурации', icon: 'car' },
     { type: 'system', label: 'Системы', icon: 'grid' },
     { type: 'unit', label: 'Узлы', icon: 'layers' },
     { type: 'component', label: 'Компоненты и детали', icon: 'boltFastener' },
     { type: 'diagram', label: 'Схемы', icon: 'schematic' },
     { type: 'procedure', label: 'Инструкции и работы', icon: 'wrench' },
     { type: 'document', label: 'Документация', icon: 'file' },
+    { type: 'section', label: 'Разделы', icon: 'grid' },
     { type: 'page', label: 'Разделы сайта', icon: 'info' }
   ];
+
+  var STATUS = {
+    'verified-official': { label: 'Заводская документация', tone: 'green' },
+    'verified-multiple': { label: 'Несколько источников', tone: 'green' },
+    'verified-single': { label: 'Один источник', tone: 'blue' },
+    'needs-confirmation': { label: 'Требует проверки', tone: 'amber' },
+    educational: { label: 'Справочный', tone: 'gray' },
+    'applicability-unknown': { label: 'Применимость ?', tone: 'gray' },
+    'verified-secondary': { label: 'Один источник', tone: 'blue' },
+    confirmed: { label: 'Несколько источников', tone: 'green' },
+    experience: { label: 'Требует проверки', tone: 'amber' }
+  };
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -87,10 +101,12 @@
       items.forEach(function (r) {
         var meta = r.subtitle || '';
         if (r.part) meta = (meta ? meta + ' · ' : '') + r.part;
+        var st = r.status ? STATUS[r.status] : null;
+        var stBadge = st ? '<span class="status-badge status-badge--' + st.tone + '">' + esc(st.label) + '</span>' : '';
         groupsHtml += '<a class="result-item" href="' + root + r.url + '">' +
           '<span class="result-item__icon">' + svgIcon(r.type === 'component' ? 'boltFastener' : g.icon) + '</span>' +
           '<span class="result-item__body"><span class="result-item__title">' + mark(r.title) + '</span>' +
-          '<span class="result-item__meta">' + esc(meta) + '</span></span>' +
+          '<span class="result-item__meta">' + esc(meta) + '</span>' + (stBadge ? '<span class="result-item__status">' + stBadge + '</span>' : '') + '</span>' +
           (r.part ? '<span class="result-item__part">' + esc(r.part) + '</span>' : '<span class="result-item__type badge badge--gold">' + esc(g.label) + '</span>') +
           '</a>';
       });
