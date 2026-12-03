@@ -102,6 +102,21 @@
     { id: 'where', re: /(где|располож|находит|стоит)/i, kinds: { component: 1, unit: 1, fuse: 1 } }
   ];
 
+  var ENTITY_RULES = [
+    { id: 'central-lock', re: /(центральн[а-яё]*\s+замок|центральн[а-яё]*\s+запира|централк)/i, strong: ['запира', 'центральн', 'блокиров'], kinds: { component: 2.5, unit: 1.8, procedure: 1.3, fuse: 1.5 } },
+    { id: 'glovebox', re: /(бардач|бордач|перчаточ|вещев)/i, strong: ['вещев', 'ящик'], kinds: { fuse: 2.5, component: 1.2, procedure: 1 } },
+    { id: 'wiper', re: /(стеклоочист|дворник|щетк)/i, strong: ['стеклоочист', 'дворник', 'щетк'], kinds: { component: 2.5, unit: 1.5, procedure: 1.2, fuse: 1.2 } },
+    { id: 'heater', re: /(отопител|печк|обдув)/i, strong: ['отопител', 'печк'], kinds: { component: 2.5, unit: 1.5, procedure: 1.2, fuse: 1.2 } },
+    { id: 'starter', re: /(стартер|пуск[а-яё]* двигател)/i, strong: ['стартер', 'пуск'], kinds: { component: 2.5, unit: 1.5, procedure: 1.2, fuse: 1.2 } },
+    { id: 'generator', re: /(генератор|зарядк)/i, strong: ['генератор', 'зарядк'], kinds: { component: 2.5, unit: 1.5, procedure: 1.2, fuse: 1.2 } },
+    { id: 'fuel-pump', re: /(бензонасос|топливн[а-яё]* насос)/i, strong: ['бензонасос', 'насос'], kinds: { component: 2.5, unit: 1.5, procedure: 1.2, fuse: 1.2 } },
+    { id: 'thermostat', re: /термостат/i, strong: ['термостат'], kinds: { component: 2.5, unit: 1.5, procedure: 1.2, fuse: 1.2 } },
+    { id: 'fan', re: /(вентилятор|охлажд)/i, strong: ['вентилятор', 'охлажд'], kinds: { component: 2.5, unit: 1.5, procedure: 1.2, fuse: 1.2 } },
+    { id: 'brake-pads', re: /(колодк|тормозн[а-яё]* колод)/i, strong: ['колодк'], kinds: { component: 2.5, unit: 1.5, procedure: 1.2 } },
+    { id: 'spark-plugs', re: /(свеч|свеч[а-яё]* зажиган)/i, strong: ['свеч'], kinds: { component: 2.5, unit: 1.5, procedure: 1.2 } },
+    { id: 'battery', re: /(аккумулятор|акб)/i, strong: ['аккумулятор', 'акб'], kinds: { component: 2.5, unit: 1.5, procedure: 1.2, fuse: 1.2 } }
+  ];
+
   var state = {
     chunks: null,
     idf: null,
@@ -175,6 +190,9 @@
 
   function renderBackendAnswer(data) {
     var html = markdownLite(String(data.answer || ''));
+    if (data.applicabilityWarning) {
+      html += '<div class="callout callout--warning" style="margin:10px 0"><div class="callout__body"><strong>Применимость</strong><p>' + escapeHtml(data.applicabilityWarning) + '</p></div></div>';
+    }
     var list = Array.isArray(data.citations) ? data.citations : (Array.isArray(data.sources) ? data.sources : []);
     if (list.length) {
       html += '<div class="ai-cite">Источники: ' + list.slice(0, 4).map(function (s, i) {
@@ -184,6 +202,12 @@
       }).join(' · ');
       if (list[0].statusLabel) html += ' · ' + statusBadge(list[0].status);
       html += '</div>';
+    }
+    if (Array.isArray(data.related) && data.related.length) {
+      html += '<div class="ai-links" style="margin-top:8px">' + data.related.slice(0, 4).map(function (r) {
+        if (!r.url) return '';
+        return '<a href="' + escapeHtml(root + String(r.url).replace(/^\//, '')) + '">' + escapeHtml(r.title || 'Материал') + ' →</a>';
+      }).join('') + '</div>';
     }
     return html;
   }
@@ -269,6 +293,18 @@
   function detectIntent(query) {
     for (var i = 0; i < INTENTS.length; i++) {
       if (INTENTS[i].re.test(query)) return INTENTS[i];
+    }
+    var q = normalize(query);
+    var entity = null;
+    for (var j = 0; j < ENTITY_RULES.length; j++) {
+      if (ENTITY_RULES[j].re.test(q)) { entity = ENTITY_RULES[j]; break; }
+    }
+    if (entity) {
+      var symptom = /(не работает|не работают|не включа|не запуска|не открыва|не закрыва|не горит|перестал|отказ|сломал)/i.test(q);
+      return { id: symptom ? 'component-symptom' : 'component', entity: entity, kinds: entity.kinds };
+    }
+    if (/(не работает|не работают|не включа|не запуска|не открыва|не закрыва|не горит|перестал|отказ|сломал)/i.test(q)) {
+      return { id: 'fault', kinds: { fault: 3, procedure: 1 } };
     }
     return null;
   }
@@ -477,6 +513,32 @@
     return html;
   }
 
+  function answerComponent(matches, intent) {
+    var entity = intent && intent.entity;
+    if (!entity) return null;
+    var list = matches.filter(function (m) {
+      if (['component', 'unit', 'procedure', 'fuse'].indexOf(m.chunk.kind) === -1) return false;
+      var hay = normalize(m.chunk.title + ' ' + m.chunk.text);
+      if (entity.id === 'central-lock') {
+        if (hay.indexOf('запира') !== -1) return true;
+        if (hay.indexOf('блокиров') !== -1 && hay.indexOf('двер') !== -1) return true;
+        if (hay.indexOf('центральн') !== -1 && hay.indexOf('двер') !== -1) return true;
+        return false;
+      }
+      return (entity.strong || []).some(function (t) { return hay.indexOf(stem(t)) !== -1 || hay.indexOf(t) !== -1; });
+    }).slice(0, 3);
+    if (!list.length) return null;
+    var html = '<p>В энциклопедии есть материалы по этому узлу:</p><ul>';
+    list.forEach(function (m) {
+      html += '<li><a href="' + escapeHtml(root + m.chunk.url + (m.chunk.anchor ? '#' + m.chunk.anchor : '')) + '">' + escapeHtml(m.chunk.title) + '</a> — ' + escapeHtml(snippet(m.chunk.text, tokensOf(state.lastQuery || '')) || m.chunk.text.slice(0, 220)) + '</li>';
+    });
+    html += '</ul>' + citeBlock(list) + chunkLinks(list, 3);
+    if (intent.id === 'component-symptom') {
+      html += '<p class="ai-disclaimer">Это материалы по узлу, а не установленный диагноз. Подтверждённой записи именно об этой неисправности может не быть — уточните симптом и проверьте цепь по схеме.</p>';
+    }
+    return html;
+  }
+
   function answerConfig(matches) {
     var list = matches.filter(function (m) { return ['configuration', 'trim', 'period'].indexOf(m.chunk.kind) !== -1; }).slice(0, 6);
     if (!list.length) return null;
@@ -659,6 +721,7 @@
       if (!html && intent.id === 'dtc') html = answerDtc(matches);
       if (!html && intent.id === 'pinout') html = answerPinout(matches, query);
       if (!html && intent.id === 'fault') html = answerFault(matches, query);
+      if (!html && (intent.id === 'component' || intent.id === 'component-symptom')) html = answerComponent(matches, intent);
       if (!html && intent.id === 'scheme') html = answerScheme(matches, intent);
       if (!html && intent.id === 'config') html = answerConfig(matches);
       if (!html && intent.id === 'vehicle') html = answerVehicle(matches);
@@ -733,12 +796,13 @@
       if (mode) mode.textContent = data.mode === 'llm' ? 'AI-бэкенд · генеративный режим' : 'AI-бэкенд · ответ по базе';
       if (!data.found) {
         logGap(question, detectIntent(question), classifyMissing(detectIntent(question), question));
-        return null; // локальный retrieval попробует найти ответ по базе
+        // Не подменяем честный not-found локальным ответом: показываем его и связанные материалы.
+        return renderBackendAnswer(data);
       }
       return renderBackendAnswer(data);
-    }).catch(function () {
+    }).catch(function (err) {
       var mode = $('[data-ai-mode]');
-      if (mode) mode.textContent = 'AI-бэкенд недоступен · локальный режим';
+      if (mode) mode.textContent = /http 429/.test(String(err && err.message)) ? 'AI-бэкенд: лимит запросов · локальный ответ' : 'AI-бэкенд недоступен · локальный режим';
       return null;
     });
   }
@@ -756,6 +820,10 @@
 
   function getEndpoint() {
     if (window.NIVA_AI_ENDPOINT) return window.NIVA_AI_ENDPOINT;
+    try {
+      var override = new URLSearchParams(window.location.search).get('aiEndpoint');
+      if (override) return override;
+    } catch (e) {}
     var meta = document.querySelector('meta[name="niva-ai-endpoint"]');
     return meta ? meta.getAttribute('content') : null;
   }
