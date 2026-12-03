@@ -615,3 +615,6 @@
 
 .result-item__status { display: inline-flex; margin-top: 3px; }
 .result-item__status .status-badge { font-size: 10px; padding: 1px 6px; }
+
+.ai-panel__actions .icon-btn { background: transparent; border: 0; }
+.ai-panel__actions .icon-btn .icon { width: 18px; height: 18px; }

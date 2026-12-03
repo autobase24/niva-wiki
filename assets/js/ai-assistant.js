@@ -423,7 +423,15 @@
     if (!top) return null;
     var quote = snippet(top.chunk.text, tokensOf(state.lastQuery || ''));
     if (!quote) return null;
-    var html = '<p>В материалах энциклопедии указано:</p><blockquote class="ai-quote">' + escapeHtml(quote) + '</blockquote>';
+    var whereIntent = intent && intent.id === 'where';
+    var hasLocation = /(располож|находит|под |над |слева|справа|в блоке|в салоне|под панель|в моторн|на панели|за |перед )/i.test(quote);
+    var html = '';
+    if (whereIntent && !hasLocation) {
+      html += '<p>Точного описания расположения в материалах энциклопедии нет. Ближайший подтверждённый материал:</p>';
+    } else {
+      html += '<p>В материалах энциклопедии указано:</p>';
+    }
+    html += '<blockquote class="ai-quote">' + escapeHtml(quote) + '</blockquote>';
     if (intent && intent.id === 'torque') html = '<p>По данным энциклопедии:</p><blockquote class="ai-quote">' + escapeHtml(quote) + '</blockquote>';
     html += citeBlock(matches.slice(0, 3).map(function (m) { return m.chunk; }));
     html += chunkLinks(matches.slice(0, 3).map(function (m) { return m.chunk; }), 3);
