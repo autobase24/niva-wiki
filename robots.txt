@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+Sitemap: https://mifkola98-wq.github.io/niva-wiki/sitemap.xml
