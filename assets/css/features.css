@@ -618,3 +618,25 @@
 
 .ai-panel__actions .icon-btn { background: transparent; border: 0; }
 .ai-panel__actions .icon-btn .icon { width: 18px; height: 18px; }
+
+/* ---------- реестр источников ---------- */
+.source-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; margin-top: 14px; }
+.source-card { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); display: flex; flex-direction: column; gap: 6px; }
+.source-card__head { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+.source-card__head h3 { margin: 0; font-size: 13px; line-height: 1.4; }
+.source-card__head h3 a { color: var(--text); text-decoration: none; }
+.source-card__head h3 a:hover { text-decoration: underline; }
+.source-card__type { font-size: 10px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-2); white-space: nowrap; }
+.source-card__meta { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+.source-card__note { margin: 0; font-size: 11.5px; color: var(--text-2); line-height: 1.45; }
+.source-card__usage { display: flex; flex-wrap: wrap; gap: 4px; margin-top: auto; }
+.source-card__usage span { font-size: 10px; padding: 1px 6px; border-radius: 999px; background: var(--surface-2); color: var(--text-2); }
+
+/* ---------- действия в результатах поиска ---------- */
+.result-wrap { display: flex; flex-direction: column; }
+.result-wrap .result-item { border-radius: 10px 10px 0 0; }
+.result-actions { display: flex; gap: 10px; padding: 3px 12px 6px 46px; border: 1px solid var(--line); border-top: 0; border-radius: 0 0 10px 10px; background: var(--surface); }
+.result-actions a, .result-actions button { border: 0; background: none; padding: 0; color: var(--text-2); font: inherit; font-size: 10.5px; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.result-actions a:hover, .result-actions button:hover { color: var(--gold); }
+.result-path { padding: 4px 12px 7px 46px; border: 1px solid var(--line); border-top: 0; border-radius: 0 0 10px 10px; background: var(--surface-2); font-size: 10.5px; color: var(--text-2); }
+.result-path[hidden] { display: none; }

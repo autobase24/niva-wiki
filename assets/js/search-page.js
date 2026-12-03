@@ -103,18 +103,35 @@
         if (r.part) meta = (meta ? meta + ' · ' : '') + r.part;
         var st = r.status ? STATUS[r.status] : null;
         var stBadge = st ? '<span class="status-badge status-badge--' + st.tone + '">' + esc(st.label) + '</span>' : '';
-        groupsHtml += '<a class="result-item" href="' + root + r.url + '">' +
+        var similarQuery = (r.title || '').split(/\s+/).slice(0, 4).join(' ');
+        var pathText = ['Главная', r.subtitle || '', r.title].filter(Boolean).join(' → ');
+        groupsHtml += '<div class="result-wrap">' +
+          '<a class="result-item" href="' + root + r.url + '">' +
           '<span class="result-item__icon">' + svgIcon(r.type === 'component' ? 'boltFastener' : g.icon) + '</span>' +
           '<span class="result-item__body"><span class="result-item__title">' + mark(r.title) + '</span>' +
           '<span class="result-item__meta">' + esc(meta) + '</span>' + (stBadge ? '<span class="result-item__status">' + stBadge + '</span>' : '') + '</span>' +
           (r.part ? '<span class="result-item__part">' + esc(r.part) + '</span>' : '<span class="result-item__type badge badge--gold">' + esc(g.label) + '</span>') +
-          '</a>';
+          '</a>' +
+          '<div class="result-actions">' +
+          '<a href="' + window.location.pathname + '?q=' + encodeURIComponent(similarQuery) + '">Похожие материалы</a>' +
+          '<button type="button" data-result-path>' + (r.subtitle ? 'Показать путь' : 'Путь к информации') + '</button>' +
+          '</div>' +
+          '<div class="result-path" hidden>' + esc(pathText) + '</div>' +
+          '</div>';
       });
       groupsHtml += '</section>';
     });
 
     var summary = '<div class="catalog-summary">Найдено ' + allResults.length + ' результатов по запросу «' + esc(query) + '»</div>';
     resultsEl.innerHTML = summary + groupsHtml;
+    Array.prototype.forEach.call(resultsEl.querySelectorAll('[data-result-path]'), function (btn) {
+      btn.addEventListener('click', function () {
+        var path = btn.closest('.result-wrap').querySelector('.result-path');
+        if (!path) return;
+        path.hidden = !path.hidden;
+        btn.textContent = path.hidden ? 'Показать путь' : 'Скрыть путь';
+      });
+    });
   }
 
   chips.forEach(function (chip) {
