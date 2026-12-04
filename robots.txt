@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 Disallow: /admin-catalog.html
+Disallow: /compare-catalog.html
 Disallow: /search.html
 Disallow: /404.html
 
