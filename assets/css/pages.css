@@ -342,3 +342,46 @@ mark { background: var(--gold-soft); color: inherit; border-radius: 3px; padding
   .proc summary { cursor: default; }
   a { color: #000; text-decoration: none; }
 }
+
+/* ---------- каталог шин ---------- */
+.catalog-stats { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0; }
+.catalog-wrap { margin-top: 6px; }
+.filter-row--secondary { align-items:flex-start; gap:10px 18px; }
+.filter-row--secondary .filter-chips { flex-wrap:wrap; }
+.filter-label { font-size:12px; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; padding-top:6px; }
+.filter-select { display:flex; flex-direction:column; gap:3px; font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; }
+.filter-select select { min-width:150px; }
+.catalog-card { display:flex; flex-direction:column; gap:10px; }
+.catalog-card .vehicle-card__head { align-items:flex-start; }
+.catalog-noimg { min-height:74px; display:flex; align-items:center; justify-content:center; gap:8px; border:1px dashed var(--line-strong); border-radius:var(--radius-sm); color:var(--muted); font-size:12px; background:var(--surface-2); }
+.catalog-noimg .icon { width:18px; height:18px; }
+.catalog-card__specs { display:grid; gap:6px; margin:0; padding:10px 0 0; border-top:1px solid var(--line); }
+.catalog-card__specs > div { display:flex; justify-content:space-between; gap:12px; font-size:12px; }
+.catalog-card__specs dt { color:var(--muted); }
+.catalog-card__specs dd { margin:0; text-align:right; font-weight:600; }
+.catalog-card__footer { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:auto; padding-top:8px; flex-wrap:wrap; }
+.catalog-product-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(260px,.38fr); gap:24px; align-items:start; }
+.catalog-product-aside { display:grid; gap:12px; position:sticky; top:84px; }
+.catalog-product-aside .callout { margin:0; }
+@media (max-width: 960px) { .catalog-product-layout { grid-template-columns:1fr; } .catalog-product-aside { position:static; } }
+@media (max-width: 640px) {
+  .catalog-card__specs > div { font-size:11px; }
+  .filter-row--secondary { flex-direction:column; }
+  .filter-select { width:100%; }
+  .filter-select select { width:100%; }
+}
+
+/* ---------- админка каталога ---------- */
+.admin-form { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; align-items:end; margin:12px 0 18px; padding:16px; border:1px solid var(--line); border-radius:var(--radius); background:var(--surface); }
+.admin-form label { display:flex; flex-direction:column; gap:5px; font-size:12px; color:var(--muted); }
+.admin-form input, .admin-form select { padding:8px 10px; border:1px solid var(--line-strong); border-radius:var(--radius-sm); background:var(--bg); color:var(--text); font:inherit; }
+.admin-form .admin-toolbar, .admin-form button { margin:0; }
+.admin-form > button { justify-self:start; }
+.small.ok { color:#1f7a43; }
+.small.error { color:#b42318; }
+
+/* ---------- предложения магазинов ---------- */
+.catalog-offers { border:1px solid var(--line); border-radius:var(--radius); padding:14px; background:var(--surface); }
+.catalog-offers__list { list-style:none; margin:8px 0 0; padding:0; display:grid; gap:8px; }
+.catalog-offers__list li { padding:8px 0; border-top:1px solid var(--line); font-size:13px; line-height:1.45; }
+.catalog-offers__list li:first-child { border-top:0; }

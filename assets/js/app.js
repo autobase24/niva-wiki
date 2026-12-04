@@ -1,4 +1,4 @@
-/* Чебылёв Н. — клиентская логика энциклопедии Chevrolet Niva 2017 */
+﻿/* Чебылёв Н. — клиентская логика энциклопедии Chevrolet Niva 2017 */
 (function () {
   'use strict';
 
@@ -270,7 +270,7 @@
       function valuesOf(item, key) {
         var raw = item.getAttribute('data-' + key) || '';
         // мультизначные ключи: системы и теги хранятся через пробел
-        if (key === 'system' || key === 'tag') return raw.split(/\s+/).filter(Boolean);
+        if (key === 'system' || key === 'tag' || key === 'unit') return raw.split(/\s+/).filter(Boolean);
         return raw ? [raw] : [];
       }
 
@@ -320,7 +320,7 @@
       function syncUrl() {
         if (!scope.hasAttribute('data-filter-url')) return;
         var params = new URLSearchParams(window.location.search);
-        ['type', 'system', 'category', 'status', 'format', 'source', 'severity', 'difficulty', 'tag'].forEach(function (key) {
+        ['type', 'system', 'category', 'status', 'format', 'source', 'severity', 'difficulty', 'tag', 'season', 'brand', 'size', 'studded', 'segment', 'fitment', 'unit'].forEach(function (key) {
           params.delete(key);
           var set = state[key];
           if (set && set.size) params.set(key, Array.from(set).join(','));
@@ -399,7 +399,7 @@
 
       // предустановленные фильтры из адресной строки
       var params = new URLSearchParams(window.location.search);
-      ['type', 'system', 'category', 'status', 'format', 'source', 'severity', 'difficulty', 'tag'].forEach(function (key) {
+      ['type', 'system', 'category', 'status', 'format', 'source', 'severity', 'difficulty', 'tag', 'season', 'brand', 'size', 'studded', 'segment', 'fitment', 'unit'].forEach(function (key) {
         var raw = params.get(key);
         if (!raw) return;
         state[key] = new Set(raw.split(',').filter(Boolean));
@@ -698,3 +698,5 @@
 
   window.NivaSearch = searchApi;
 })();
+
+
