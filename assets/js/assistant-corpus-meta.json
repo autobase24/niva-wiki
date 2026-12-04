@@ -1,7 +1,7 @@
 {
-  "version": "niva-ai-e39ad2c175a2",
-  "sha256": "e39ad2c175a2200bede807b7febd31cffdcc2cc4e4130a9ee4833f20bc396a53",
-  "chunks": 1693,
-  "builtAt": "2026-12-03T13:50:36.713Z",
+  "version": "niva-ai-07beaa26ca09",
+  "sha256": "07beaa26ca0940fb731dddb581ceeb2148fa3b46a0f4e8a626af0ec346cd392a",
+  "chunks": 1722,
+  "builtAt": "2026-12-04T10:59:17.479Z",
   "source": "NIVA WIKI build/build.mjs"
 }
