@@ -74,10 +74,6 @@
     table.innerHTML = html;
     root.innerHTML = '';
     root.appendChild(table);
-    var note = document.createElement('p');
-    note.className = 'small muted';
-    note.textContent = 'Цены и наличие не сравниваются: в каталоге нет подтверждённых предложений магазинов.';
-    root.appendChild(note);
   }
 
   function esc(v) {

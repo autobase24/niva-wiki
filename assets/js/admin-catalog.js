@@ -79,6 +79,8 @@
       renderSources(results[0].sources);
       renderJobs(results[1].jobs);
       renderErrors(results[2].errors);
+      var priceNote = $('[data-admin-price-note]');
+      if (priceNote) priceNote.hidden = false;
       setStatus('Подключено: ' + endpoint, 'ok');
       message('Данные обновлены.');
     } catch (e) {
@@ -108,6 +110,8 @@
     if (clear) clear.addEventListener('click', function () {
       endpoint = ''; token = '';
       sessionStorage.removeItem(EP_KEY); sessionStorage.removeItem(TOKEN_KEY);
+      var priceNote = $('[data-admin-price-note]');
+      if (priceNote) priceNote.hidden = true;
       if (ep) ep.value = ''; if (tk) tk.value = '';
       setStatus('Токен удалён из этого браузера', 'muted');
     });
